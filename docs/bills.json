@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-11-30T04:04:20+00:00",
+ "generated_at": "2026-12-01T00:01:48+00:00",
  "states": "all",
  "categories": [
   {
@@ -1122,6 +1122,60 @@
    "change": null
   },
   {
+   "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0891",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "introduced",
+   "status_label": "Introduced",
+   "latest_action": "Retained by the Council",
+   "latest_action_date": "2026-12-01",
+   "upcoming": true,
+   "introduced": null,
+   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
+   "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "PR 26-0847",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Declaration Resolution of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "introduced",
+   "status_label": "Introduced",
+   "latest_action": "Retained by the Council",
+   "latest_action_date": "2026-12-01",
+   "upcoming": true,
+   "introduced": null,
+   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-11-30",
+   "first_seen": "2026-11-30"
+  },
+  {
    "id": "8f663709-5b3d-4732-a403-ea40f2c2bdbb",
    "jurisdiction": "state",
    "state": "NJ",
@@ -1227,33 +1281,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-11",
    "changed_on": "2026-11-11",
-   "change": null
-  },
-  {
-   "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "B 26-0602",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "First Reading",
-   "latest_action_date": "2026-11-10",
-   "upcoming": false,
-   "introduced": "2026-02-24",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-02",
-   "changed_on": "2026-11-13",
    "change": null
   },
   {
@@ -1416,33 +1443,6 @@
    "classification": "auto-title",
    "first_seen": "2026-10-20",
    "changed_on": "2026-10-22",
-   "change": null
-  },
-  {
-   "id": "7949669a-bf51-4548-84bc-f01d35851dcb",
-   "jurisdiction": "state",
-   "state": "IL",
-   "bill": "SB 3488",
-   "title": "WIND & SOLAR AFFECT WATER FLOW",
-   "session": "104th General Assembly, 2026 Session",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Added as Co-Sponsor Sen. Chris Balkema",
-   "latest_action_date": "2026-10-15",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://ilga.gov/Legislation/BillStatus?DocNum=3488&GAID=18&DocTypeID=SB&LegId=166489&SessionID=114",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-16",
-   "changed_on": "2026-10-16",
    "change": null
   }
  ]
