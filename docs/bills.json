@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-01T00:01:48+00:00",
+ "generated_at": "2026-12-02T08:37:35+00:00",
  "states": "all",
  "categories": [
   {
@@ -21,7 +21,7 @@
   {
    "slug": "land-use",
    "name": "Land Use & Development",
-   "count": 7
+   "count": 6
   },
   {
    "slug": "materials-circularity",
@@ -36,16 +36,70 @@
   {
    "slug": "environmental-justice",
    "name": "Environmental Justice",
-   "count": 3
+   "count": 4
   },
   {
    "slug": "infrastructure-resilience",
    "name": "Infrastructure & Resilience",
-   "count": 19
+   "count": 16
   }
  ],
  "attribution": "Bill data via Bill Commons (billcommons.org), sourced from official state legislative records and Open States.",
  "bills": [
+  {
+   "id": "4964b8b4-affc-4494-b234-876e09d40422",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "SB 1219",
+   "title": "Energy efficiency programs: discontinuance of administration.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-02-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1219",
+   "category": "building-energy",
+   "category_name": "Building & Energy",
+   "categories": [
+    "building-energy"
+   ],
+   "topics": [
+    "Building & Energy"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "97e77e78-0a63-4e58-bfed-5f08cc5f3e80",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 196",
+   "title": "School Energy Efficiency Stimulus Program.",
+   "session": "2025-2026 Regular Session",
+   "status": "withdrawn",
+   "status_label": "Withdrawn",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB196",
+   "category": "building-energy",
+   "category_name": "Building & Energy",
+   "categories": [
+    "building-energy"
+   ],
+   "topics": [
+    "Building & Energy"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
   {
    "id": "26515534-36f7-4dc2-a327-48db3e1b06b7",
    "jurisdiction": "state",
@@ -105,62 +159,6 @@
    "change": null
   },
   {
-   "id": "7a84af84-5b17-43cf-a189-ed9e84f427d9",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "SB 913",
-   "title": "Resource adequacy: aggregated distributed energy resources.",
-   "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State. Chapter 987, Statutes of 2026.",
-   "latest_action_date": "2026-09-30",
-   "upcoming": false,
-   "introduced": "2026-01-27",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB913",
-   "category": "building-energy",
-   "category_name": "Building & Energy",
-   "categories": [
-    "building-energy",
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Building & Energy",
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
-  },
-  {
-   "id": "58c6a9f4-1bcb-457f-8995-743b85a79e11",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "SB 908",
-   "title": "Residential windows: retrofitting: residential window replacement projects: California Building Code compliance.",
-   "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State. Chapter 787, Statutes of 2026.",
-   "latest_action_date": "2026-09-29",
-   "upcoming": false,
-   "introduced": "2026-01-22",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB908",
-   "category": "building-energy",
-   "category_name": "Building & Energy",
-   "categories": [
-    "building-energy"
-   ],
-   "topics": [
-    "Building & Energy"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
-  },
-  {
    "id": "2990af44-268b-4b45-92ea-55fba648fdec",
    "jurisdiction": "state",
    "state": "MI",
@@ -213,6 +211,60 @@
    "first_seen": "2026-11-14",
    "changed_on": "2026-11-14",
    "change": null
+  },
+  {
+   "id": "7ad61644-8fdc-41de-b43c-cd37529d6fa7",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 1822",
+   "title": "School facilities: project priorities: extreme heat and climate change.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-03-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1822",
+   "category": "climate-emissions",
+   "category_name": "Climate & Emissions",
+   "categories": [
+    "climate-emissions"
+   ],
+   "topics": [
+    "Climate & Emissions"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "48b24ab0-8f0b-4054-97d3-bf677c0d3d16",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 2672",
+   "title": "Transportation fuels: gasoline specifications: air pollution.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-03-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2672",
+   "category": "climate-emissions",
+   "category_name": "Climate & Emissions",
+   "categories": [
+    "climate-emissions"
+   ],
+   "topics": [
+    "Climate & Emissions"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "46d55035-a500-4af6-8688-b072e1d5b3aa",
@@ -325,60 +377,58 @@
    "change": null
   },
   {
-   "id": "6069618a-6b1d-443d-a23f-6dd833bef749",
+   "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
    "jurisdiction": "state",
    "state": "CA",
-   "bill": "AB 1486",
-   "title": "Climate resiliency: research farms: grant program.",
+   "bill": "AB 638",
+   "title": "Stormwater: uses: irrigation.",
    "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State - Chapter 879, Statutes of 2026.",
-   "latest_action_date": "2026-09-30",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": "2025-02-21",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1486",
-   "category": "climate-emissions",
-   "category_name": "Climate & Emissions",
+   "introduced": "2025-03-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB638",
+   "category": "water-resources",
+   "category_name": "Water Resources",
    "categories": [
-    "climate-emissions",
-    "infrastructure-resilience"
+    "water-resources"
    ],
    "topics": [
-    "Climate & Emissions",
-    "Infrastructure & Resilience"
+    "Water Resources"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-10-07",
-   "changed_on": "2026-10-07",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
-   "id": "f91a4b2b-70ad-41a0-82a6-ccb3412de557",
+   "id": "06537652-54a0-4c4c-8414-75d9bc8025cd",
    "jurisdiction": "state",
    "state": "CA",
-   "bill": "SB 1048",
-   "title": "State Seal of Climate Literacy.",
+   "bill": "AB 2132",
+   "title": "California Environmental Quality Act: exemption: groundwater recharge project.",
    "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State. Chapter 819, Statutes of 2026.",
-   "latest_action_date": "2026-09-29",
+   "status": "dead",
+   "status_label": "Failed",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": "2026-02-12",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1048",
-   "category": "climate-emissions",
-   "category_name": "Climate & Emissions",
+   "introduced": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2132",
+   "category": "water-resources",
+   "category_name": "Water Resources",
    "categories": [
-    "climate-emissions"
+    "water-resources"
    ],
    "topics": [
-    "Climate & Emissions"
+    "Water Resources"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-10-07",
-   "changed_on": "2026-10-07",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "128e2a56-2d6e-46ac-bd88-da37da9c6930",
@@ -493,60 +543,85 @@
    "change": null
   },
   {
-   "id": "77ec71a6-3eef-4571-8785-e11c0cc12213",
+   "id": "034a9ed8-69d8-4419-9a33-1aabd547c230",
    "jurisdiction": "state",
-   "state": "NH",
-   "bill": "HB 459",
-   "title": "relative to acreage requirements and zoning regarding sewer infrastructure and single-family residential uses.",
-   "session": "2026 Regular Session",
-   "status": "died_on_adjournment",
-   "status_label": "Died on adjournment",
-   "latest_action": "Interim Study Report: Recommended for Future Legislation  10/01/2026 (Vote 9-0; )",
-   "latest_action_date": "2026-10-05",
+   "state": "MI",
+   "bill": "HB 6027",
+   "title": "Land use: zoning and growth management; short-term rentals; clarify prohibition on total ban of. Amends sec. 207 of 2006 PA 110 (MCL 125.3207).   TIE BAR WITH: HB 6026'26",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "referred to second reading",
+   "latest_action_date": "2026-12-01",
    "upcoming": false,
-   "introduced": "2025-01-10",
-   "url": "https://gc.nh.gov/bill_Status/advanced.aspx",
-   "category": "water-resources",
-   "category_name": "Water Resources",
+   "introduced": "2026-06-02",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6027",
+   "category": "land-use",
+   "category_name": "Land Use & Development",
    "categories": [
-    "water-resources",
     "land-use"
    ],
    "topics": [
-    "Water Resources",
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
-   "id": "46f235b6-a0a9-4e79-99fb-24ceb14f79d7",
+   "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
    "jurisdiction": "state",
    "state": "CA",
-   "bill": "SB 1085",
-   "title": "Water supply planning: housing developments.",
+   "bill": "AB 735",
+   "title": "Planning and zoning: logistics use developments: truck routes.",
    "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State. Chapter 1004, Statutes of 2026.",
-   "latest_action_date": "2026-09-30",
+   "status": "dead",
+   "status_label": "Failed",
+   "latest_action": "Died on Senate inactive file.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": "2026-02-13",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1085",
-   "category": "water-resources",
-   "category_name": "Water Resources",
+   "introduced": "2025-03-26",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB735",
+   "category": "land-use",
+   "category_name": "Land Use & Development",
    "categories": [
-    "water-resources"
+    "land-use"
    ],
    "topics": [
-    "Water Resources"
+    "Land Use & Development"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "2da012d7-3f9c-48b2-a017-a496ef03b035",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "SB 1122",
+   "title": "Planning and zoning: annual progress report: accessory dwelling unit ordinances.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-02-17",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1122",
+   "category": "land-use",
+   "category_name": "Land Use & Development",
+   "categories": [
+    "land-use"
+   ],
+   "topics": [
+    "Land Use & Development"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "38006d83-aa0a-4b9d-a359-4afe2827ed3f",
@@ -634,87 +709,58 @@
    "change": null
   },
   {
-   "id": "b470cb74-c59a-484a-a4cd-4aa1c6e5491d",
+   "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
    "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5751",
-   "title": "Requires municipal zoning compliance certification for DOT issuance or renewal of heliport and helipad facility licenses; directs DOT to verify compliance with applicable municipal zoning requirements prior to license approval.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Transportation and Independent Authorities Committee",
-   "latest_action_date": "2026-11-16",
+   "state": "CA",
+   "bill": "SB 1258",
+   "title": "Hazardous waste: site remediation: residential suitability guidelines.",
+   "session": "2025-2026 Regular Session",
+   "status": "withdrawn",
+   "status_label": "Withdrawn",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5751",
-   "category": "land-use",
-   "category_name": "Land Use & Development",
+   "introduced": "2026-02-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1258",
+   "category": "materials-circularity",
+   "category_name": "Materials & Circularity",
    "categories": [
-    "land-use"
+    "materials-circularity"
    ],
    "topics": [
-    "Land Use & Development"
+    "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-17",
-   "changed_on": "2026-11-17",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
-   "id": "153a59c3-f285-4758-8a78-0fbd21972718",
+   "id": "adcb1988-e995-4e4a-9dab-7720b815d327",
    "jurisdiction": "state",
-   "state": "OH",
-   "bill": "HB 997",
-   "title": "Regards recovery housing residences and zoning",
-   "session": "2025-2026 Regular Session (136th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to committee",
-   "latest_action_date": "2026-11-10",
+   "state": "CA",
+   "bill": "AB 2100",
+   "title": "Organic waste: manure management: interagency task force: project approval.",
+   "session": "2025-2026 Regular Session",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": null,
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb997",
-   "category": "land-use",
-   "category_name": "Land Use & Development",
+   "introduced": "2026-03-25",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2100",
+   "category": "materials-circularity",
+   "category_name": "Materials & Circularity",
    "categories": [
-    "land-use"
+    "materials-circularity"
    ],
    "topics": [
-    "Land Use & Development"
+    "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
-  },
-  {
-   "id": "92b0698b-a2f5-4b50-9b7c-0f7fb12eb8ab",
-   "jurisdiction": "state",
-   "state": "PA",
-   "bill": "HB 2888",
-   "title": "An Act establishing reporting and information submission requirements for hyperscale computer data centers operating in this Commonwealth; providing for alternative compliance payments, for energy plans, for water plans, for regional benefits plans, for ratepayer protections, for community benefit plans and agreements, for municipal comments, for confidentiality, for records, for lists of tenants, for enforcement, for regulations and guidelines and for municipal zoning; imposing duties on the Department of Environmental Protection, the Department of Community and Economic Development and the Pennsylvania Public Utility Commission; and imposing penalties.",
-   "session": "2025-2026 Regular Session (209th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to Energy",
-   "latest_action_date": "2026-11-04",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.palegis.us/legislation/bills/2025/hb2888",
-   "category": "land-use",
-   "category_name": "Land Use & Development",
-   "categories": [
-    "land-use",
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Land Use & Development",
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-06",
-   "changed_on": "2026-11-06",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "999ee4e5-eb9d-4dba-8a88-532db1ac4f7c",
@@ -825,58 +871,58 @@
    "change": null
   },
   {
-   "id": "e37a42a8-1a24-4778-abd5-34bc9c6f4c8e",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 4599",
-   "title": "Requires DEP to regulate scrap metal facilities as recycling facilities.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-09-28",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4599",
-   "category": "materials-circularity",
-   "category_name": "Materials & Circularity",
-   "categories": [
-    "materials-circularity"
-   ],
-   "topics": [
-    "Materials & Circularity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-08",
-   "changed_on": "2026-10-08",
-   "change": null
-  },
-  {
-   "id": "7147e8c1-f68d-42b0-bc92-f5208cddb13c",
+   "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
    "jurisdiction": "state",
    "state": "CA",
-   "bill": "AB 2667",
-   "title": "Vape products: household hazardous waste: advertising.",
+   "bill": "AB 803",
+   "title": "Urban forestry: school greening.",
    "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State - Chapter 722, Statutes of 2026.",
-   "latest_action_date": "2026-09-28",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
-   "introduced": "2026-06-10",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2667",
-   "category": "materials-circularity",
-   "category_name": "Materials & Circularity",
+   "introduced": "2025-03-24",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB803",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
    "categories": [
-    "materials-circularity"
+    "nature-biodiversity"
    ],
    "topics": [
-    "Materials & Circularity"
+    "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-10-08",
-   "changed_on": "2026-10-08",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "e1f5bc15-a0a2-48a4-8cc9-37448c93bde5",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 1624",
+   "title": "Public Lands Protection Act.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1624",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "7076090d-cff3-43e9-8b79-d39d03f2d959",
@@ -903,60 +949,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-17",
    "changed_on": "2026-11-17",
-   "change": null
-  },
-  {
-   "id": "fc915a83-2930-4b7e-ba22-4623bbb9354e",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "AB 1666",
-   "title": "Forest management: biomass innovation parks: wood products.",
-   "session": "2025-2026 Regular Session",
-   "status": "vetoed",
-   "status_label": "Vetoed",
-   "latest_action": "Vetoed by Governor.",
-   "latest_action_date": "2026-09-30",
-   "upcoming": false,
-   "introduced": "2026-03-19",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1666",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-08",
-   "changed_on": "2026-10-08",
-   "change": null
-  },
-  {
-   "id": "e780d91a-6f79-49d8-8f0f-71c1d12c6129",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "AB 1987",
-   "title": "Department-managed lands: wildlife areas: hunting.",
-   "session": "2025-2026 Regular Session",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Chaptered by Secretary of State - Chapter 913, Statutes of 2026.",
-   "latest_action_date": "2026-09-30",
-   "upcoming": false,
-   "introduced": "2026-03-02",
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1987",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
    "change": null
   },
   {
@@ -1039,6 +1031,33 @@
    "first_seen": "2026-11-14",
    "changed_on": "2026-11-14",
    "change": null
+  },
+  {
+   "id": "040d00b8-a558-4706-a71c-38576605f08b",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 2170",
+   "title": "California Environmental Quality Act: overburdened communities: notices and hearings: translations.",
+   "session": "2025-2026 Regular Session",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "From committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-03-19",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2170",
+   "category": "environmental-justice",
+   "category_name": "Environmental Justice",
+   "categories": [
+    "environmental-justice"
+   ],
+   "topics": [
+    "Environmental Justice"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "afa343bb-626c-4a17-866b-d7c9267654d4",
@@ -1132,7 +1151,7 @@
    "status_label": "Introduced",
    "latest_action": "Retained by the Council",
    "latest_action_date": "2026-12-01",
-   "upcoming": true,
+   "upcoming": false,
    "introduced": null,
    "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
    "category": "infrastructure-resilience",
@@ -1144,9 +1163,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-11-30",
    "changed_on": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "change": "new"
   },
   {
    "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
@@ -1159,7 +1178,7 @@
    "status_label": "Introduced",
    "latest_action": "Retained by the Council",
    "latest_action_date": "2026-12-01",
-   "upcoming": true,
+   "upcoming": false,
    "introduced": null,
    "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26",
    "category": "infrastructure-resilience",
@@ -1171,9 +1190,90 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-11-30",
    "changed_on": "2026-11-30",
-   "first_seen": "2026-11-30"
+   "change": "new"
+  },
+  {
+   "id": "8ec28330-372e-4fe8-8e58-9326694cadbc",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 2748",
+   "title": "Building standards: affordable housing developments: electric vehicle charging.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": "2026-05-14",
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2748",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "a6ef36c5-688c-4c81-944a-f6a924b2bfa6",
+   "jurisdiction": "state",
+   "state": "CA",
+   "bill": "AB 443",
+   "title": "Energy Commission: integrated energy policy report: curtailed solar and wind generation: hydrogen production.",
+   "session": "2025-2026 Regular Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "From Senate committee without further action.",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB443",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
+  },
+  {
+   "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 5010",
+   "title": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5010",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-02",
+   "first_seen": "2026-12-02"
   },
   {
    "id": "8f663709-5b3d-4732-a403-ea40f2c2bdbb",
@@ -1227,33 +1327,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-21",
    "changed_on": "2026-11-21",
-   "change": null
-  },
-  {
-   "id": "5fdf43f0-ae2a-4c68-8656-6f2e37395a45",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5823",
-   "title": "\"New Jersey Franchised Automobile Industry Retail (FAIR) Sales Act\"; repeals statute permitting Tesla and other zero emission vehicle manufacturers to sell vehicles directly to consumers; prohibits motor vehicle galleries and studios.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Consumer Affairs Committee",
-   "latest_action_date": "2026-11-16",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5823",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-17",
-   "changed_on": "2026-11-17",
    "change": null
   },
   {
@@ -1389,60 +1462,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-14",
    "changed_on": "2026-11-14",
-   "change": null
-  },
-  {
-   "id": "f7a338be-90b7-423d-9d59-9c9149dc4041",
-   "jurisdiction": "state",
-   "state": "PA",
-   "bill": "HB 2866",
-   "title": "An Act imposing a fee on energy consumption taxpayers; providing for an energy ratepayer rebate; imposing duties on the Pennsylvania Public Utility Commission; and establishing the Energy Ratepayer Protection Fund.",
-   "session": "2025-2026 Regular Session (209th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to Energy",
-   "latest_action_date": "2026-10-20",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.palegis.us/legislation/bills/2025/hb2866",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-21",
-   "changed_on": "2026-10-21",
-   "change": null
-  },
-  {
-   "id": "764133ad-d9e0-4849-9a2a-49ea40ac522f",
-   "jurisdiction": "state",
-   "state": "PA",
-   "bill": "SB 210",
-   "title": "An Act amending Title 75 (Vehicles) of the Pennsylvania Consolidated Statutes, in miscellaneous provisions relating to operation of vehicles, providing for the offense of interference with operation or movement of a public transit vehicle.",
-   "session": "2025-2026 Regular Session (209th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Re-referred to Appropriations",
-   "latest_action_date": "2026-10-20",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.palegis.us/senate/committees/roll-call-votes/vote-list/vote-summary?committeecode=19&rollcallid=42&sessYr=2025&sessInd=0",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-20",
-   "changed_on": "2026-10-22",
    "change": null
   }
  ]
