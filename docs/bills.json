@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-02T08:37:35+00:00",
+ "generated_at": "2026-12-03T13:14:44+00:00",
  "states": "all",
  "categories": [
   {
@@ -69,9 +69,9 @@
     "Building & Energy"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "97e77e78-0a63-4e58-bfed-5f08cc5f3e80",
@@ -96,9 +96,9 @@
     "Building & Energy"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "26515534-36f7-4dc2-a327-48db3e1b06b7",
@@ -235,9 +235,9 @@
     "Climate & Emissions"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "48b24ab0-8f0b-4054-97d3-bf677c0d3d16",
@@ -262,9 +262,9 @@
     "Climate & Emissions"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "46d55035-a500-4af6-8688-b072e1d5b3aa",
@@ -399,9 +399,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "06537652-54a0-4c4c-8414-75d9bc8025cd",
@@ -426,9 +426,36 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
+  },
+  {
+   "id": "a480119f-354c-4da8-8a36-5419515d9633",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 4980",
+   "title": "Requires DEP to establish online reporting system for schools and child care centers to report test results concerning lead in drinking water.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4980",
+   "category": "water-resources",
+   "category_name": "Water Resources",
+   "categories": [
+    "water-resources"
+   ],
+   "topics": [
+    "Water Resources"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-03",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "128e2a56-2d6e-46ac-bd88-da37da9c6930",
@@ -457,33 +484,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-24",
    "changed_on": "2026-11-24",
-   "change": null
-  },
-  {
-   "id": "ba9c7a5a-83e3-4003-8a97-9d72eb55bcb4",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5768",
-   "title": "Requires DEP to establish maximum contaminant level for certain perfluoroalkyl and polyfluoroalkyl substances in drinking water and establish private well testing program.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Environment and Solid Waste Committee",
-   "latest_action_date": "2026-11-16",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5768",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources"
-   ],
-   "topics": [
-    "Water Resources"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-17",
-   "changed_on": "2026-11-17",
    "change": null
   },
   {
@@ -565,9 +565,9 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
@@ -592,9 +592,9 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "2da012d7-3f9c-48b2-a017-a496ef03b035",
@@ -619,9 +619,9 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "38006d83-aa0a-4b9d-a359-4afe2827ed3f",
@@ -731,9 +731,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "adcb1988-e995-4e4a-9dab-7720b815d327",
@@ -758,9 +758,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "999ee4e5-eb9d-4dba-8a88-532db1ac4f7c",
@@ -893,9 +893,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "e1f5bc15-a0a2-48a4-8cc9-37448c93bde5",
@@ -920,24 +920,24 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
-   "id": "7076090d-cff3-43e9-8b79-d39d03f2d959",
+   "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 5740",
-   "title": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
+   "bill": "S 5007",
+   "title": "Provides gross income tax deduction for amounts paid to taxpayers for sale of certain real property interests for conservation purposes; authorizes carryforward of allowable deduction for 15 years.",
    "session": "222",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Agriculture and Natural Resources Committee",
-   "latest_action_date": "2026-11-16",
+   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "latest_action_date": "2026-11-30",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5740",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5007",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -947,9 +947,36 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-17",
-   "changed_on": "2026-11-17",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-03",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 5040",
+   "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
+   "latest_action_date": "2026-11-30",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-03",
+   "first_seen": "2026-12-03"
   },
   {
    "id": "f92d4446-f26b-471f-897f-02ff2d2a644f",
@@ -1006,33 +1033,6 @@
    "change": null
   },
   {
-   "id": "e456079f-6cd1-4dbb-b03c-79d4483578bc",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5497",
-   "title": "Requires forest stewardship plan for certain lands acquired for recreation and conservation purposes.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Agriculture and Natural Resources Committee",
-   "latest_action_date": "2026-09-14",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5497",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
-   "change": null
-  },
-  {
    "id": "040d00b8-a558-4706-a71c-38576605f08b",
    "jurisdiction": "state",
    "state": "CA",
@@ -1055,9 +1055,9 @@
     "Environmental Justice"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "afa343bb-626c-4a17-866b-d7c9267654d4",
@@ -1165,7 +1165,7 @@
    "classification": "auto-title",
    "first_seen": "2026-11-30",
    "changed_on": "2026-11-30",
-   "change": "new"
+   "change": null
   },
   {
    "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
@@ -1192,7 +1192,7 @@
    "classification": "auto-title",
    "first_seen": "2026-11-30",
    "changed_on": "2026-11-30",
-   "change": "new"
+   "change": null
   },
   {
    "id": "8ec28330-372e-4fe8-8e58-9326694cadbc",
@@ -1217,9 +1217,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "a6ef36c5-688c-4c81-944a-f6a924b2bfa6",
@@ -1244,9 +1244,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
@@ -1271,9 +1271,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "first_seen": "2026-12-02"
+   "change": "new"
   },
   {
    "id": "8f663709-5b3d-4732-a403-ea40f2c2bdbb",
