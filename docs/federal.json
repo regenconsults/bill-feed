@@ -1,7 +1,7 @@
 {
  "version": 1,
  "jurisdiction": "federal",
- "generated_at": "2026-12-03T13:15:00+00:00",
+ "generated_at": "2026-12-04T11:32:59+00:00",
  "congress": 119,
  "scope": "Bills and joint resolutions (H.R., S., H.J.Res., S.J.Res.) in the current Congress with official action in the last 180 days",
  "categories": [
@@ -47,13 +47,13 @@
   }
  ],
  "sync": {
-  "last_attempt_at": "2026-12-03T13:15:00+00:00",
+  "last_attempt_at": "2026-12-04T11:32:59+00:00",
   "status": "ok",
   "last_error": null,
-  "last_success_at": "2026-12-03T13:15:00+00:00",
-  "api_calls": 329,
-  "needs_review": 364,
-  "candidates_in_window": 567
+  "last_success_at": "2026-12-04T11:32:59+00:00",
+  "api_calls": 317,
+  "needs_review": 366,
+  "candidates_in_window": 570
  },
  "attribution": "Federal bill data retrieved from Congress.gov (https://www.congress.gov/), the official website for U.S. federal legislative information.",
  "bills": [
@@ -108,7 +108,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5338",
    "source_updated_at": "2026-09-18T17:19:32Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "building-energy",
    "category_name": "Building & Energy",
@@ -264,7 +264,7 @@
    "actions_total": 21,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3106",
    "source_updated_at": "2026-09-19T23:39:04Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "building-energy",
    "category_name": "Building & Energy",
@@ -324,7 +324,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4892",
    "source_updated_at": "2026-09-08T18:09:59Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "building-energy",
    "category_name": "Building & Energy",
@@ -389,7 +389,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
    "source_updated_at": "2026-11-20T13:13:38Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -502,7 +502,7 @@
    "actions_total": 11,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11101",
    "source_updated_at": "2026-11-20T13:13:38Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -569,7 +569,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10778",
    "source_updated_at": "2026-10-26T20:35:41Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -673,8 +673,8 @@
    ],
    "actions_total": 11,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5045",
-   "source_updated_at": "2026-10-07T15:57:04Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-03T16:19:21Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -734,7 +734,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5668",
    "source_updated_at": "2026-10-15T20:53:03Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -805,7 +805,7 @@
    "actions_total": 4,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10585",
    "source_updated_at": "2026-10-05T12:48:34Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "climate-emissions",
    "category_name": "Climate & Emissions",
@@ -990,7 +990,7 @@
    "actions_total": 27,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/240",
    "source_updated_at": "2026-10-22T13:49:19Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "water-resources",
    "category_name": "Water Resources",
@@ -1191,7 +1191,7 @@
    "actions_total": 30,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7250",
    "source_updated_at": "2026-09-30T16:47:40Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "water-resources",
    "category_name": "Water Resources",
@@ -1204,6 +1204,76 @@
    "first_seen": "2026-11-14",
    "changed_on": "2026-11-14",
    "change": null
+  },
+  {
+   "id": "us-congress-119-hr-10292",
+   "jurisdiction": "federal",
+   "legislative_body": "U.S. Congress",
+   "state": null,
+   "congress": 119,
+   "bill_type": "HR",
+   "bill_number": "10292",
+   "bill": "H.R. 10292",
+   "session": "119th Congress",
+   "origin_chamber": "House",
+   "title": "Southern Nevada Wastewater Infrastructure Lands Act",
+   "summary": null,
+   "summary_version": null,
+   "sponsor": "Rep. Titus, Dina [D-NV-1]",
+   "cosponsors_count": null,
+   "policy_area": "Public Lands and Natural Resources",
+   "committees": [
+    "Natural Resources Committee"
+   ],
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Referred to the Subcommittee on Federal Lands.",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": "2026-09-03",
+   "passed_house_date": null,
+   "passed_senate_date": null,
+   "enacted_date": null,
+   "effective_date": null,
+   "law_number": null,
+   "actions": [
+    {
+     "date": "2026-12-03",
+     "text": "Referred to the Subcommittee on Federal Lands.",
+     "type": "Committee"
+    },
+    {
+     "date": "2026-09-03",
+     "text": "Referred to the House Committee on Natural Resources.",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2026-09-03",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2026-09-03",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    }
+   ],
+   "actions_total": 4,
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10292",
+   "source_updated_at": "2026-12-04T09:06:28Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
+   "classification": "auto-title-summary",
+   "category": "water-resources",
+   "category_name": "Water Resources",
+   "categories": [
+    "water-resources"
+   ],
+   "topics": [
+    "Water Resources"
+   ],
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "us-congress-119-s-4595",
@@ -1261,7 +1331,7 @@
    "actions_total": 4,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4595",
    "source_updated_at": "2026-12-02T12:03:29Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "water-resources",
    "category_name": "Water Resources",
@@ -1271,9 +1341,9 @@
    "topics": [
     "Water Resources"
    ],
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "us-congress-119-s-3542",
@@ -1331,7 +1401,7 @@
    "actions_total": 4,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3542",
    "source_updated_at": "2026-12-02T12:03:28Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "water-resources",
    "category_name": "Water Resources",
@@ -1341,9 +1411,9 @@
    "topics": [
     "Water Resources"
    ],
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "us-congress-119-s-4573",
@@ -1411,7 +1481,7 @@
    "actions_total": 6,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4573",
    "source_updated_at": "2026-12-03T06:08:25Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "water-resources",
    "category_name": "Water Resources",
@@ -1424,71 +1494,6 @@
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
    "change": "new"
-  },
-  {
-   "id": "us-congress-119-hr-11164",
-   "jurisdiction": "federal",
-   "legislative_body": "U.S. Congress",
-   "state": null,
-   "congress": 119,
-   "bill_type": "HR",
-   "bill_number": "11164",
-   "bill": "H.R. 11164",
-   "session": "119th Congress",
-   "origin_chamber": "House",
-   "title": "DeWeese Reservoir Expansion Project Act",
-   "summary": null,
-   "summary_version": null,
-   "sponsor": "Rep. Pettersen, Brittany [D-CO-7]",
-   "cosponsors_count": null,
-   "policy_area": null,
-   "committees": [
-    "Transportation and Infrastructure Committee"
-   ],
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to the House Committee on Transportation and Infrastructure.",
-   "latest_action_date": "2026-11-24",
-   "upcoming": false,
-   "introduced": "2026-11-24",
-   "passed_house_date": null,
-   "passed_senate_date": null,
-   "enacted_date": null,
-   "effective_date": null,
-   "law_number": null,
-   "actions": [
-    {
-     "date": "2026-11-24",
-     "text": "Referred to the House Committee on Transportation and Infrastructure.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2026-11-24",
-     "text": "Introduced in House",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2026-11-24",
-     "text": "Introduced in House",
-     "type": "IntroReferral"
-    }
-   ],
-   "actions_total": 3,
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11164",
-   "source_updated_at": "2026-11-25T10:28:35Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
-   "classification": "auto-title-summary",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources"
-   ],
-   "topics": [
-    "Water Resources"
-   ],
-   "first_seen": "2026-11-25",
-   "changed_on": "2026-11-25",
-   "change": null
   },
   {
    "id": "us-congress-119-hr-2785",
@@ -1566,7 +1571,7 @@
    "actions_total": 8,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
    "source_updated_at": "2026-12-01T20:35:25Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "land-use",
    "category_name": "Land Use & Development",
@@ -1626,7 +1631,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5553",
    "source_updated_at": "2026-10-14T19:31:13Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "land-use",
    "category_name": "Land Use & Development",
@@ -1693,7 +1698,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/456",
    "source_updated_at": "2026-09-17T11:03:28Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "land-use",
    "category_name": "Land Use & Development",
@@ -1763,7 +1768,7 @@
    "actions_total": 4,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9267",
    "source_updated_at": "2026-07-01T20:27:59Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "land-use",
    "category_name": "Land Use & Development",
@@ -1830,7 +1835,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11129",
    "source_updated_at": "2026-11-21T11:28:36Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -1895,7 +1900,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10993",
    "source_updated_at": "2026-12-02T21:57:31Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -1960,7 +1965,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10958",
    "source_updated_at": "2026-11-17T19:00:48Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -2025,7 +2030,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10947",
    "source_updated_at": "2026-11-13T09:07:18Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -2090,7 +2095,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10790",
    "source_updated_at": "2026-10-19T19:17:26Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -2150,7 +2155,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5674",
    "source_updated_at": "2026-10-20T16:34:36Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
@@ -2310,7 +2315,7 @@
    "actions_total": 22,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/629",
    "source_updated_at": "2026-07-31T13:48:32Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
@@ -2323,6 +2328,257 @@
    "first_seen": "2026-11-14",
    "changed_on": "2026-11-14",
    "change": null
+  },
+  {
+   "id": "us-congress-119-hr-11059",
+   "jurisdiction": "federal",
+   "legislative_body": "U.S. Congress",
+   "state": null,
+   "congress": 119,
+   "bill_type": "HR",
+   "bill_number": "11059",
+   "bill": "H.R. 11059",
+   "session": "119th Congress",
+   "origin_chamber": "House",
+   "title": "To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area.",
+   "summary": null,
+   "summary_version": null,
+   "sponsor": "Rep. Hoyer, Steny H. [D-MD-5]",
+   "cosponsors_count": null,
+   "policy_area": "Public Lands and Natural Resources",
+   "committees": [
+    "Natural Resources Committee"
+   ],
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Referred to the Subcommittee on Federal Lands.",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": "2026-11-18",
+   "passed_house_date": null,
+   "passed_senate_date": null,
+   "enacted_date": null,
+   "effective_date": null,
+   "law_number": null,
+   "actions": [
+    {
+     "date": "2026-12-03",
+     "text": "Referred to the Subcommittee on Federal Lands.",
+     "type": "Committee"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "Referred to the House Committee on Natural Resources.",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2026-11-18",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    }
+   ],
+   "actions_total": 4,
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11059",
+   "source_updated_at": "2026-12-04T09:06:28Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
+   "classification": "auto-title-summary",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "us-congress-119-s-1433",
+   "jurisdiction": "federal",
+   "legislative_body": "U.S. Congress",
+   "state": null,
+   "congress": 119,
+   "bill_type": "S",
+   "bill_number": "1433",
+   "bill": "S. 1433",
+   "session": "119th Congress",
+   "origin_chamber": "Senate",
+   "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
+   "summary": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025\nThis bill revises and reauthorizes through FY2031 the Northwest Straits Marine Conservation Initiative and its Northwest Straits Advisory Commission. The initiative and the commission work to protect and restore marine waters, habitats, and species of the Northwest Straits region. The region stretches from Snohomish and Jefferson counties in Washington state to the Canadian border and includes the U.S. marine waters of the Strait of Juan de Fuca, the San Juan Islands, and the northern area of the Puget Sound.\nThe bill establishes requirements regarding the commission's membership, goals, and duties. Among other duties, the commission must provide resources and technical support for marine resources committees, develop scientifically sound restoration and protection recommendations, and serve as a public forum for informal policy discussions about the marine ecosystem of the Northwest Straits region.",
+   "summary_version": "Reported to Senate (2025-09-29)",
+   "sponsor": "Sen. Murray, Patty [D-WA]",
+   "cosponsors_count": 1,
+   "policy_area": "Environmental Protection",
+   "committees": [
+    "Commerce, Science, and Transportation Committee"
+   ],
+   "status": "passed_one_chamber",
+   "status_label": "Passed one chamber",
+   "latest_action": "Held at the desk.",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": "2025-04-10",
+   "passed_house_date": null,
+   "passed_senate_date": "2026-12-02",
+   "enacted_date": null,
+   "effective_date": null,
+   "law_number": null,
+   "actions": [
+    {
+     "date": "2026-12-03",
+     "text": "Held at the desk.",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Received in the House.",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Passed Senate with an amendment by Unanimous Consent.",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Measure laid before Senate by unanimous consent. (consideration: CR S5917-5920)",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-02",
+     "text": "The committee substitute withdrawn by Unanimous Consent.",
+     "type": "Floor"
+    },
+    {
+     "date": "2025-09-29",
+     "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 172.",
+     "type": "Calendars"
+    },
+    {
+     "date": "2025-09-29",
+     "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-67.",
+     "type": "Committee"
+    },
+    {
+     "date": "2025-09-29",
+     "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-67.",
+     "type": "Committee"
+    },
+    {
+     "date": "2025-04-30",
+     "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
+     "type": "Committee"
+    },
+    {
+     "date": "2025-04-10",
+     "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2025-04-10",
+     "text": "Introduced in Senate",
+     "type": "IntroReferral"
+    }
+   ],
+   "actions_total": 12,
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1433",
+   "source_updated_at": "2026-12-04T09:06:21Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
+   "classification": "auto-title-summary",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "first_seen": "2026-12-03",
+   "change": "moved",
+   "changed_on": "2026-12-04",
+   "previous_status_label": "Passed one chamber"
+  },
+  {
+   "id": "us-congress-119-hr-1472",
+   "jurisdiction": "federal",
+   "legislative_body": "U.S. Congress",
+   "state": null,
+   "congress": 119,
+   "bill_type": "HR",
+   "bill_number": "1472",
+   "bill": "H.R. 1472",
+   "session": "119th Congress",
+   "origin_chamber": "House",
+   "title": "Wyoming Public Lands Initiative Act of 2025",
+   "summary": null,
+   "summary_version": null,
+   "sponsor": "Rep. Hageman, Harriet M. [R-WY-At Large]",
+   "cosponsors_count": null,
+   "policy_area": "Public Lands and Natural Resources",
+   "committees": [
+    "Natural Resources Committee"
+   ],
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Referred to the Subcommittee on Federal Lands.",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": "2025-02-21",
+   "passed_house_date": null,
+   "passed_senate_date": null,
+   "enacted_date": null,
+   "effective_date": null,
+   "law_number": null,
+   "actions": [
+    {
+     "date": "2026-12-03",
+     "text": "Referred to the Subcommittee on Federal Lands.",
+     "type": "Committee"
+    },
+    {
+     "date": "2025-02-21",
+     "text": "Referred to the House Committee on Natural Resources.",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2025-02-21",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    },
+    {
+     "date": "2025-02-21",
+     "text": "Introduced in House",
+     "type": "IntroReferral"
+    }
+   ],
+   "actions_total": 4,
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1472",
+   "source_updated_at": "2026-12-04T09:06:16Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
+   "classification": "auto-title-summary",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "us-congress-119-hr-2317",
@@ -2471,8 +2727,8 @@
    ],
    "actions_total": 22,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
-   "source_updated_at": "2026-12-03T11:56:35Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-04T10:48:33Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
@@ -2482,109 +2738,9 @@
    "topics": [
     "Nature & Biodiversity"
    ],
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "us-congress-119-s-1433",
-   "jurisdiction": "federal",
-   "legislative_body": "U.S. Congress",
-   "state": null,
-   "congress": 119,
-   "bill_type": "S",
-   "bill_number": "1433",
-   "bill": "S. 1433",
-   "session": "119th Congress",
-   "origin_chamber": "Senate",
-   "title": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2026",
-   "summary": "Northwest Straits Marine Conservation Initiative Reauthorization Act of 2025\nThis bill revises and reauthorizes through FY2031 the Northwest Straits Marine Conservation Initiative and its Northwest Straits Advisory Commission. The initiative and the commission work to protect and restore marine waters, habitats, and species of the Northwest Straits region. The region stretches from Snohomish and Jefferson counties in Washington state to the Canadian border and includes the U.S. marine waters of the Strait of Juan de Fuca, the San Juan Islands, and the northern area of the Puget Sound.\nThe bill establishes requirements regarding the commission's membership, goals, and duties. Among other duties, the commission must provide resources and technical support for marine resources committees, develop scientifically sound restoration and protection recommendations, and serve as a public forum for informal policy discussions about the marine ecosystem of the Northwest Straits region.",
-   "summary_version": "Reported to Senate (2025-09-29)",
-   "sponsor": "Sen. Murray, Patty [D-WA]",
-   "cosponsors_count": 1,
-   "policy_area": "Environmental Protection",
-   "committees": [
-    "Commerce, Science, and Transportation Committee"
-   ],
-   "status": "passed_one_chamber",
-   "status_label": "Passed one chamber",
-   "latest_action": "Passed Senate with an amendment by Unanimous Consent.",
-   "latest_action_date": "2026-12-02",
-   "upcoming": false,
-   "introduced": "2025-04-10",
-   "passed_house_date": null,
-   "passed_senate_date": "2026-12-02",
-   "enacted_date": null,
-   "effective_date": null,
-   "law_number": null,
-   "actions": [
-    {
-     "date": "2026-12-02",
-     "text": "Passed Senate with an amendment by Unanimous Consent.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-12-02",
-     "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous Consent.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-12-02",
-     "text": "Measure laid before Senate by unanimous consent.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-12-02",
-     "text": "The committee substitute withdrawn by Unanimous Consent.",
-     "type": "Floor"
-    },
-    {
-     "date": "2025-09-29",
-     "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 172.",
-     "type": "Calendars"
-    },
-    {
-     "date": "2025-09-29",
-     "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-67.",
-     "type": "Committee"
-    },
-    {
-     "date": "2025-09-29",
-     "text": "Committee on Commerce, Science, and Transportation. Reported by Senator Cruz with an amendment in the nature of a substitute. With written report No. 119-67.",
-     "type": "Committee"
-    },
-    {
-     "date": "2025-04-30",
-     "text": "Committee on Commerce, Science, and Transportation. Ordered to be reported with amendments favorably.",
-     "type": "Committee"
-    },
-    {
-     "date": "2025-04-10",
-     "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2025-04-10",
-     "text": "Introduced in Senate",
-     "type": "IntroReferral"
-    }
-   ],
-   "actions_total": 10,
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1433",
-   "source_updated_at": "2026-12-03T12:18:29Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
-   "classification": "auto-title-summary",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "change": "new",
-   "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "us-congress-119-s-5840",
@@ -2632,7 +2788,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5840",
    "source_updated_at": "2026-12-03T11:56:24Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
@@ -2642,226 +2798,9 @@
    "topics": [
     "Nature & Biodiversity"
    ],
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "us-congress-119-hr-2709",
-   "jurisdiction": "federal",
-   "legislative_body": "U.S. Congress",
-   "state": null,
-   "congress": 119,
-   "bill_type": "HR",
-   "bill_number": "2709",
-   "bill": "H.R. 2709",
-   "session": "119th Congress",
-   "origin_chamber": "House",
-   "title": "Save Our Sequoias Act",
-   "summary": "Save Our Sequoias Act\n This bill provides for the conservation of giant sequoia trees (Sequoiadendron giganteum) in California. \n Specifically, it provides statutory authority for the Giant Sequoia Lands Coalition and outlines the coalition's duties. The coalition must submit a Giant Sequoia Health and Resiliency Assessment and annually update it. The information from the assessment must be made available so the information can be integrated into certain other plans. The coalition must also create and maintain a website that contains the assessment, educational materials, searchable information about individual giant sequoia groves, and a searchable database to track the status and costs of reforestation and rehabilitation activities.\n In addition, the bill declares an emergency on certain public lands and allows officials to carry out protection plans during the emergency to respond to the threat of wildfires, insects, and drought. The emergency expires after seven years.\n The Department of the Interior must develop and implement a Giant Sequoia Reforestation and Rehabilitation Strategy.\n Finally, the bill establishes a variety of programs and funds to support the conservation of giant sequoias.",
-   "summary_version": "Introduced in House (2025-04-08)",
-   "sponsor": "Rep. Fong, Vince [R-CA-20]",
-   "cosponsors_count": 29,
-   "policy_area": "Environmental Protection",
-   "committees": [
-    "Energy and Natural Resources Committee",
-    "Agriculture Committee",
-    "Natural Resources Committee"
-   ],
-   "status": "passed_one_chamber",
-   "status_label": "Passed one chamber",
-   "latest_action": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
-   "latest_action_date": "2026-12-01",
-   "upcoming": false,
-   "introduced": "2025-04-08",
-   "passed_house_date": "2026-03-16",
-   "passed_senate_date": null,
-   "enacted_date": null,
-   "effective_date": null,
-   "law_number": null,
-   "actions": [
-    {
-     "date": "2026-12-01",
-     "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-09-16",
-     "text": "Committee on Energy and Natural Resources. Hearings held.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-03-17",
-     "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "Motion to reconsider laid on the table Agreed to without objection.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2503-2507)",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H2503-2507)",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2709.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "Considered under suspension of the rules. (consideration: CR H2503-2509)",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-16",
-     "text": "Mr. Westerman moved to suspend the rules and pass the bill, as amended.",
-     "type": "Floor"
-    },
-    {
-     "date": "2026-03-12",
-     "text": "Placed on the Union Calendar, Calendar No. 466.",
-     "type": "Calendars"
-    },
-    {
-     "date": "2026-03-12",
-     "text": "Committee on Agriculture discharged.",
-     "type": "Discharge"
-    },
-    {
-     "date": "2026-03-12",
-     "text": "Committee on Agriculture discharged.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-03-12",
-     "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-542, Part I.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-03-12",
-     "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-542, Part I.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-03-05",
-     "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous Consent.",
-     "type": "Committee"
-    },
-    {
-     "date": "2026-03-05",
-     "text": "Committee Consideration and Mark-up Session Held",
-     "type": "Committee"
-    },
-    {
-     "date": "2025-04-18",
-     "text": "Referred to the Subcommittee on Forestry and Horticulture.",
-     "type": "Committee"
-    },
-    {
-     "date": "2025-04-08",
-     "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2025-04-08",
-     "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2025-04-08",
-     "text": "Introduced in House",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2025-04-08",
-     "text": "Introduced in House",
-     "type": "IntroReferral"
-    }
-   ],
-   "actions_total": 21,
-   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2709",
-   "source_updated_at": "2026-12-02T11:56:39Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
-   "classification": "auto-title-summary",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "change": "new",
-   "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "id": "us-congress-119-s-5811",
-   "jurisdiction": "federal",
-   "legislative_body": "U.S. Congress",
-   "state": null,
-   "congress": 119,
-   "bill_type": "S",
-   "bill_number": "5811",
-   "bill": "S. 5811",
-   "session": "119th Congress",
-   "origin_chamber": "Senate",
-   "title": "A bill to reauthorize the Junior Duck Stamp Conservation and Design Program Act of 1994, and for other purposes.",
-   "summary": null,
-   "summary_version": null,
-   "sponsor": "Sen. Heinrich, Martin [D-NM]",
-   "cosponsors_count": 1,
-   "policy_area": null,
-   "committees": [
-    "Environment and Public Works Committee"
-   ],
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Read twice and referred to the Committee on Environment and Public Works.",
-   "latest_action_date": "2026-11-19",
-   "upcoming": false,
-   "introduced": "2026-11-19",
-   "passed_house_date": null,
-   "passed_senate_date": null,
-   "enacted_date": null,
-   "effective_date": null,
-   "law_number": null,
-   "actions": [
-    {
-     "date": "2026-11-19",
-     "text": "Read twice and referred to the Committee on Environment and Public Works.",
-     "type": "IntroReferral"
-    },
-    {
-     "date": "2026-11-19",
-     "text": "Introduced in Senate",
-     "type": "IntroReferral"
-    }
-   ],
-   "actions_total": 2,
-   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5811",
-   "source_updated_at": "2026-12-02T06:18:43Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
-   "classification": "auto-title-summary",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "first_seen": "2026-11-20",
-   "changed_on": "2026-11-20",
-   "change": null
+   "change": "new"
   },
   {
    "id": "us-congress-119-hr-10488",
@@ -2938,7 +2877,7 @@
    "actions_total": 7,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10488",
    "source_updated_at": "2026-10-01T15:10:39Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "environmental-justice",
    "category_name": "Environmental Justice",
@@ -3009,7 +2948,7 @@
    "actions_total": 4,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10007",
    "source_updated_at": "2026-10-06T18:43:25Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "environmental-justice",
    "category_name": "Environmental Justice",
@@ -3045,8 +2984,8 @@
    ],
    "status": "passed_both",
    "status_label": "Passed both chambers",
-   "latest_action": "Motion to reconsider laid on the table Agreed to without objection.",
-   "latest_action_date": "2026-12-01",
+   "latest_action": "Presented to President.",
+   "latest_action_date": "2026-12-03",
    "upcoming": false,
    "introduced": "2025-03-25",
    "passed_house_date": "2026-04-27",
@@ -3055,6 +2994,16 @@
    "effective_date": null,
    "law_number": null,
    "actions": [
+    {
+     "date": "2026-12-03",
+     "text": "Presented to President.",
+     "type": "Floor"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Presented to President.",
+     "type": "President"
+    },
     {
      "date": "2026-12-01",
      "text": "Motion to reconsider laid on the table Agreed to without objection.",
@@ -3194,22 +3143,12 @@
      "date": "2026-07-14",
      "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 453.",
      "type": "Calendars"
-    },
-    {
-     "date": "2026-07-13",
-     "text": "Read the first time. Placed on Senate Legislative Calendar under Read the First Time.",
-     "type": "Calendars"
-    },
-    {
-     "date": "2026-04-28",
-     "text": "Received in the Senate.",
-     "type": "IntroReferral"
     }
    ],
-   "actions_total": 44,
+   "actions_total": 46,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
-   "source_updated_at": "2026-12-03T09:05:36Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-04T09:05:51Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3221,9 +3160,10 @@
     "Infrastructure & Resilience",
     "Water Resources"
    ],
-   "change": "new",
-   "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-03",
+   "change": "moved",
+   "changed_on": "2026-12-04",
+   "previous_status_label": "Passed both chambers"
   },
   {
    "id": "us-congress-119-hr-11086",
@@ -3240,7 +3180,7 @@
    "summary": null,
    "summary_version": null,
    "sponsor": "Rep. Barragán, Nanette Diaz [D-CA-44]",
-   "cosponsors_count": 5,
+   "cosponsors_count": 6,
    "policy_area": "Energy",
    "committees": [
     "Energy and Commerce Committee"
@@ -3275,8 +3215,8 @@
    ],
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11086",
-   "source_updated_at": "2026-12-02T09:06:16Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-04T09:06:21Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3336,7 +3276,7 @@
    "actions_total": 2,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5733",
    "source_updated_at": "2026-12-01T05:04:50Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3400,8 +3340,8 @@
    ],
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11034",
-   "source_updated_at": "2026-11-17T06:23:36Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-03T16:19:43Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3466,7 +3406,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11022",
    "source_updated_at": "2026-11-18T09:06:57Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3551,7 +3491,7 @@
    "actions_total": 7,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/465",
    "source_updated_at": "2026-11-17T09:05:41Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3636,7 +3576,7 @@
    "actions_total": 7,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/140",
    "source_updated_at": "2026-11-17T06:18:36Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3701,7 +3641,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10988",
    "source_updated_at": "2026-11-14T16:33:06Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3765,8 +3705,8 @@
    ],
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10989",
-   "source_updated_at": "2026-11-17T13:22:33Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "source_updated_at": "2026-12-03T16:19:38Z",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3831,7 +3771,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10980",
    "source_updated_at": "2026-11-17T19:11:59Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3926,7 +3866,7 @@
    "actions_total": 9,
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1564",
    "source_updated_at": "2026-10-14T19:00:47Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
@@ -3991,7 +3931,7 @@
    "actions_total": 3,
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10674",
    "source_updated_at": "2026-11-10T14:14:16Z",
-   "last_verified_at": "2026-12-03T13:15:00+00:00",
+   "last_verified_at": "2026-12-04T11:32:59+00:00",
    "classification": "auto-title-summary",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
