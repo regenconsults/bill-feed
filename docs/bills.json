@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-03T13:14:44+00:00",
+ "generated_at": "2026-12-04T11:32:44+00:00",
  "states": "all",
  "categories": [
   {
@@ -31,7 +31,7 @@
   {
    "slug": "nature-biodiversity",
    "name": "Nature & Biodiversity",
-   "count": 8
+   "count": 9
   },
   {
    "slug": "environmental-justice",
@@ -41,7 +41,7 @@
   {
    "slug": "infrastructure-resilience",
    "name": "Infrastructure & Resilience",
-   "count": 16
+   "count": 17
   }
  ],
  "attribution": "Bill data via Bill Commons (billcommons.org), sourced from official state legislative records and Open States.",
@@ -213,6 +213,37 @@
    "change": null
   },
   {
+   "id": "8caac531-8aef-4077-9482-786d73d75c5a",
+   "jurisdiction": "state",
+   "state": "NH",
+   "bill": "HB 246",
+   "title": "directing the state conservation committee to implement the conservation district climate resilience grant program and making an appropriation therefor.",
+   "session": "2026 Regular Session",
+   "status": "dead",
+   "status_label": "Failed",
+   "latest_action": "Inexpedient to Legislate, Senate Rule 3-23, Adjournment 12/02/2026;",
+   "latest_action_date": "2026-12-02",
+   "upcoming": false,
+   "introduced": "2025-01-07",
+   "url": "https://gc.nh.gov/bill_Status/advanced.aspx",
+   "category": "climate-emissions",
+   "category_name": "Climate & Emissions",
+   "categories": [
+    "climate-emissions",
+    "nature-biodiversity",
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Climate & Emissions",
+    "Nature & Biodiversity",
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
    "id": "7ad61644-8fdc-41de-b43c-cd37529d6fa7",
    "jurisdiction": "state",
    "state": "CA",
@@ -350,33 +381,6 @@
    "change": null
   },
   {
-   "id": "f25e35ce-3c7f-49c3-955d-6de7b4e45a05",
-   "jurisdiction": "state",
-   "state": "IL",
-   "bill": "HB 4773",
-   "title": "CLIMATE CHANGE SUPERFUND",
-   "session": "104th General Assembly, 2026 Session",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Added Co-Sponsor Rep. Maura Hirschauer",
-   "latest_action_date": "2026-10-23",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://ilga.gov/Legislation/BillStatus?DocNum=4773&GAID=18&DocTypeID=HB&LegId=165917&SessionID=114",
-   "category": "climate-emissions",
-   "category_name": "Climate & Emissions",
-   "categories": [
-    "climate-emissions"
-   ],
-   "topics": [
-    "Climate & Emissions"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-24",
-   "changed_on": "2026-10-24",
-   "change": null
-  },
-  {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
    "jurisdiction": "state",
    "state": "CA",
@@ -453,9 +457,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "128e2a56-2d6e-46ac-bd88-da37da9c6930",
@@ -947,9 +951,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
@@ -974,9 +978,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-03",
    "changed_on": "2026-12-03",
-   "first_seen": "2026-12-03"
+   "change": "new"
   },
   {
    "id": "f92d4446-f26b-471f-897f-02ff2d2a644f",
@@ -1139,6 +1143,60 @@
    "first_seen": "2026-10-08",
    "changed_on": "2026-10-08",
    "change": null
+  },
+  {
+   "id": "429f0847-8848-41c9-b753-9176958d9b60",
+   "jurisdiction": "state",
+   "state": "MA",
+   "bill": "SD 4385",
+   "title": "Massachusetts Clean Energy Center Electric Vehicle Projection 2026 Report",
+   "session": "2025-2026 Regular Session (194th General Court)",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "Placed on file",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://malegislature.gov/Bills/194/SD4385",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "id": "12b9b603-2686-468e-81e8-ef53b6f70a57",
+   "jurisdiction": "state",
+   "state": "MA",
+   "bill": "SD 4386",
+   "title": "Massachusetts Department of Energy Resources Offers Rebates for Electric Vehicles (\"MOR-EV\") Program 2025 Report",
+   "session": "2025-2026 Regular Session (194th General Court)",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "Placed on file",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://malegislature.gov/Bills/194/SD4386",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-04",
+   "first_seen": "2026-12-04"
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1408,60 +1466,6 @@
    "classification": "auto-title",
    "first_seen": "2026-10-23",
    "changed_on": "2026-10-23",
-   "change": null
-  },
-  {
-   "id": "df47a010-f4ba-42cf-ac6d-e8c705fd7b89",
-   "jurisdiction": "state",
-   "state": "NH",
-   "bill": "HB 1410",
-   "title": "creating a new classification for electric vehicles.",
-   "session": "2026 Regular Session",
-   "status": "died_on_adjournment",
-   "status_label": "Died on adjournment",
-   "latest_action": "Interim Study Report: Recommended for Future Legislation  10/20/2026 (Vote 8-0; )",
-   "latest_action_date": "2026-10-21",
-   "upcoming": false,
-   "introduced": "2025-12-04",
-   "url": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=2296&inflect=2",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-16",
-   "changed_on": "2026-10-23",
-   "change": null
-  },
-  {
-   "id": "a23ceee4-c27b-4b02-9195-a2ce4054f551",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "HB 6431",
-   "title": "Natural resources: floodplains; predisaster flood resilience grant program; establish. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding secs. 33709, 33710 & 33711.",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "bill electronically reproduced 10/14/2026",
-   "latest_action_date": "2026-10-21",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6431",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-14",
-   "changed_on": "2026-11-14",
    "change": null
   }
  ]
