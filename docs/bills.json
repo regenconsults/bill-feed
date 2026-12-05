@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-05T04:12:40+00:00",
+ "generated_at": "2026-12-05T19:13:11+00:00",
  "states": "all",
  "categories": [
   {
@@ -735,9 +735,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "change": "new"
   },
   {
    "id": "16c4b56f-1742-4f60-b00e-0712d9333c04",
@@ -762,9 +762,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "change": "new"
   },
   {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
@@ -1221,9 +1221,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "first_seen": "2026-12-05"
+   "change": "new"
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1249,8 +1249,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-11-30",
-   "change": "moved",
    "changed_on": "2026-12-05",
+   "change": "moved",
    "previous_status_label": "Introduced"
   },
   {
