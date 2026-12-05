@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-04T11:32:44+00:00",
+ "generated_at": "2026-12-05T04:12:40+00:00",
  "states": "all",
  "categories": [
   {
@@ -71,7 +71,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "97e77e78-0a63-4e58-bfed-5f08cc5f3e80",
@@ -98,7 +98,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "26515534-36f7-4dc2-a327-48db3e1b06b7",
@@ -239,9 +239,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "first_seen": "2026-12-04"
+   "change": "new"
   },
   {
    "id": "7ad61644-8fdc-41de-b43c-cd37529d6fa7",
@@ -268,7 +268,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "48b24ab0-8f0b-4054-97d3-bf677c0d3d16",
@@ -295,7 +295,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "46d55035-a500-4af6-8688-b072e1d5b3aa",
@@ -405,7 +405,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "06537652-54a0-4c4c-8414-75d9bc8025cd",
@@ -432,7 +432,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "a480119f-354c-4da8-8a36-5419515d9633",
@@ -571,7 +571,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
@@ -598,7 +598,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "2da012d7-3f9c-48b2-a017-a496ef03b035",
@@ -625,7 +625,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "38006d83-aa0a-4b9d-a359-4afe2827ed3f",
@@ -713,6 +713,60 @@
    "change": null
   },
   {
+   "id": "03b14c1a-f5fd-46cf-b575-08cc77d578d7",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 1244",
+   "title": "Marihuana: other; 2018 IL 1; make subject to the electronic smoking device recycling act. Amends sec. 4 of 2018 IL 1 (MCL 333.27954).   TIE BAR WITH: SB 1242'26,  SB 1243'26,  SB 1245'26",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1244",
+   "category": "materials-circularity",
+   "category_name": "Materials & Circularity",
+   "categories": [
+    "materials-circularity"
+   ],
+   "topics": [
+    "Materials & Circularity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-05",
+   "first_seen": "2026-12-05"
+  },
+  {
+   "id": "16c4b56f-1742-4f60-b00e-0712d9333c04",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 1242",
+   "title": "Trade: business regulation; recycling and collection programs for electronic smoking devices; require certain producers and retailers to implement. Creates new act.   TIE BAR WITH: SB 1243'26,  SB 1244'26,  SB 1245'26",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1242",
+   "category": "materials-circularity",
+   "category_name": "Materials & Circularity",
+   "categories": [
+    "materials-circularity"
+   ],
+   "topics": [
+    "Materials & Circularity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-05",
+   "first_seen": "2026-12-05"
+  },
+  {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
    "jurisdiction": "state",
    "state": "CA",
@@ -737,7 +791,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "adcb1988-e995-4e4a-9dab-7720b815d327",
@@ -764,7 +818,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "999ee4e5-eb9d-4dba-8a88-532db1ac4f7c",
@@ -791,33 +845,6 @@
    "classification": "auto-title",
    "first_seen": "2026-10-26",
    "changed_on": "2026-10-26",
-   "change": null
-  },
-  {
-   "id": "8840ec5a-9aa3-438c-906e-c6f3487015a6",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "HB 6429",
-   "title": "Environmental protection: solid waste; definition of coal combustion residuals; provide for. Amends, adds & repeals (See bill).",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "bill electronically reproduced 10/14/2026",
-   "latest_action_date": "2026-10-21",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6429",
-   "category": "materials-circularity",
-   "category_name": "Materials & Circularity",
-   "categories": [
-    "materials-circularity"
-   ],
-   "topics": [
-    "Materials & Circularity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-15",
-   "changed_on": "2026-10-15",
    "change": null
   },
   {
@@ -848,33 +875,6 @@
    "change": null
   },
   {
-   "id": "6d355509-dcef-414c-aee0-6d0de37a258f",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 681",
-   "title": "\"Electronic Cigarette Extended Producer Responsibility Act.\"",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to Senate Budget and Appropriations Committee",
-   "latest_action_date": "2026-10-08",
-   "upcoming": false,
-   "introduced": "2026-01-13",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S681",
-   "category": "materials-circularity",
-   "category_name": "Materials & Circularity",
-   "categories": [
-    "materials-circularity"
-   ],
-   "topics": [
-    "Materials & Circularity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-09",
-   "changed_on": "2026-10-09",
-   "change": null
-  },
-  {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
    "jurisdiction": "state",
    "state": "CA",
@@ -899,7 +899,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "e1f5bc15-a0a2-48a4-8cc9-37448c93bde5",
@@ -926,7 +926,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
@@ -1061,7 +1061,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "afa343bb-626c-4a17-866b-d7c9267654d4",
@@ -1167,9 +1167,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "first_seen": "2026-12-04"
+   "change": "new"
   },
   {
    "id": "12b9b603-2686-468e-81e8-ef53b6f70a57",
@@ -1194,9 +1194,36 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "first_seen": "2026-12-04"
+   "change": "new"
+  },
+  {
+   "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0602",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "introduced",
+   "status_label": "Introduced",
+   "latest_action": "Final Reading",
+   "latest_action_date": "2026-12-01",
+   "upcoming": false,
+   "introduced": "2026-02-24",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-05",
+   "first_seen": "2026-12-05"
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1207,7 +1234,7 @@
    "session": "Council Period 26 (2025-2026)",
    "status": "introduced",
    "status_label": "Introduced",
-   "latest_action": "Retained by the Council",
+   "latest_action": "First Reading",
    "latest_action_date": "2026-12-01",
    "upcoming": false,
    "introduced": null,
@@ -1222,35 +1249,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-11-30",
-   "changed_on": "2026-11-30",
-   "change": null
-  },
-  {
-   "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "PR 26-0847",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Declaration Resolution of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "Retained by the Council",
-   "latest_action_date": "2026-12-01",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-30",
-   "changed_on": "2026-11-30",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-05",
+   "previous_status_label": "Introduced"
   },
   {
    "id": "8ec28330-372e-4fe8-8e58-9326694cadbc",
@@ -1277,7 +1278,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "a6ef36c5-688c-4c81-944a-f6a924b2bfa6",
@@ -1304,7 +1305,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
@@ -1331,7 +1332,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": "new"
+   "change": null
   },
   {
    "id": "8f663709-5b3d-4732-a403-ea40f2c2bdbb",
