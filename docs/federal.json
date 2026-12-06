@@ -47,9 +47,9 @@
   }
  ],
  "sync": {
-  "last_attempt_at": "2026-12-05T04:12:54+00:00",
-  "status": "ok",
-  "last_error": null,
+  "last_attempt_at": "2026-12-06T03:49:17+00:00",
+  "status": "error",
+  "last_error": "ReadTimeout after 31 calls",
   "last_success_at": "2026-12-05T04:12:54+00:00",
   "api_calls": 215,
   "needs_review": 367,
