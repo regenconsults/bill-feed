@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-06T19:10:19+00:00",
+ "generated_at": "2026-12-07T04:09:06+00:00",
  "states": "all",
  "categories": [
   {
@@ -46,6 +46,36 @@
  ],
  "attribution": "Bill data via Bill Commons (billcommons.org), sourced from official state legislative records and Open States.",
  "bills": [
+  {
+   "id": "26515534-36f7-4dc2-a327-48db3e1b06b7",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 4729",
+   "title": "Modifies geographic restrictions for solar energy projects participating in community solar program.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported and Referred to Assembly Appropriations Committee",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4729",
+   "category": "building-energy",
+   "category_name": "Building & Energy",
+   "categories": [
+    "building-energy",
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Building & Energy",
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-10-25",
+   "change": "moved",
+   "changed_on": "2026-12-07",
+   "previous_status_label": "In committee"
+  },
   {
    "id": "4964b8b4-affc-4494-b234-876e09d40422",
    "jurisdiction": "state",
@@ -98,35 +128,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "26515534-36f7-4dc2-a327-48db3e1b06b7",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 4729",
-   "title": "Modifies geographic restrictions for solar energy projects participating in community solar program.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Received in the Assembly, Referred to Assembly Telecommunications and Utilities Committee",
-   "latest_action_date": "2026-10-29",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4729",
-   "category": "building-energy",
-   "category_name": "Building & Energy",
-   "categories": [
-    "building-energy",
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Building & Energy",
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-25",
-   "changed_on": "2026-10-30",
    "change": null
   },
   {
@@ -213,6 +214,33 @@
    "change": null
   },
   {
+   "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5845",
+   "title": "Establishes emissions limits for certain electric power generators used by data centers.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced, Referred to Assembly Science, Innovation and Technology Committee",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5845",
+   "category": "climate-emissions",
+   "category_name": "Climate & Emissions",
+   "categories": [
+    "climate-emissions"
+   ],
+   "topics": [
+    "Climate & Emissions"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
    "id": "8caac531-8aef-4077-9482-786d73d75c5a",
    "jurisdiction": "state",
    "state": "NH",
@@ -241,7 +269,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "change": "new"
+   "change": null
   },
   {
    "id": "7ad61644-8fdc-41de-b43c-cd37529d6fa7",
@@ -351,33 +379,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-04",
    "changed_on": "2026-11-21",
-   "change": null
-  },
-  {
-   "id": "bb4da447-b4fa-48f9-a011-8b3379c242a8",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5778",
-   "title": "Codifies finding that greenhouse gas emissions contribute to climate change and endanger public health, safety, welfare, and environment; amends \"Air Pollution Control Act (1954)\" to define greenhouse gases as air pollutants subject to regulation.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Environment and Solid Waste Committee",
-   "latest_action_date": "2026-11-16",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5778",
-   "category": "climate-emissions",
-   "category_name": "Climate & Emissions",
-   "categories": [
-    "climate-emissions"
-   ],
-   "topics": [
-    "Climate & Emissions"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-17",
-   "changed_on": "2026-11-17",
    "change": null
   },
   {
@@ -1169,7 +1170,61 @@
    "classification": "auto-title",
    "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "change": "new"
+   "change": null
+  },
+  {
+   "id": "bfbb3075-38d3-4742-8003-52560c332951",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5694",
+   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported and Referred to Assembly Appropriations Committee",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-07",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "b2a396a5-7f86-478c-94cb-79debbad13f9",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5853",
+   "title": "Amends Fiscal Year 2027 annual appropriations act to appropriate monies from Global Warming Solutions Fund for residential ratepayer relief by December 31, 2026.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
+   "latest_action_date": "2026-12-03",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5853",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-07",
+   "first_seen": "2026-12-07"
   },
   {
    "id": "12b9b603-2686-468e-81e8-ef53b6f70a57",
@@ -1196,7 +1251,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
-   "change": "new"
+   "change": null
   },
   {
    "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
@@ -1305,60 +1360,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5010",
-   "title": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5010",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-02",
-   "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "8f663709-5b3d-4732-a403-ea40f2c2bdbb",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 4688",
-   "title": "Excludes biomass, solar, and wind energy systems located on rooftops or exception areas from certain size restrictions and approval requirements applicable to preserved farmland.*",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Received in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-23",
-   "upcoming": false,
-   "introduced": "2026-03-16",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A4688",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-24",
-   "changed_on": "2026-11-24",
    "change": null
   },
   {
