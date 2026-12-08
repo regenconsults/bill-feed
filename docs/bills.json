@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-07T04:09:06+00:00",
+ "generated_at": "2026-12-08T00:27:18+00:00",
  "states": "all",
  "categories": [
   {
@@ -72,8 +72,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-10-25",
-   "change": "moved",
    "changed_on": "2026-12-07",
+   "change": "moved",
    "previous_status_label": "In committee"
   },
   {
@@ -236,9 +236,9 @@
     "Climate & Emissions"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-07",
    "changed_on": "2026-12-07",
-   "first_seen": "2026-12-07"
+   "change": "new"
   },
   {
    "id": "8caac531-8aef-4077-9482-786d73d75c5a",
@@ -382,6 +382,33 @@
    "change": null
   },
   {
+   "id": "9ab40daf-dcd8-448d-9243-e69c74c60d9c",
+   "jurisdiction": "state",
+   "state": "MA",
+   "bill": "SD 4394",
+   "title": "Department of Environmental Protection Safe Drinking Water CY25 Report",
+   "session": "2025-2026 Regular Session (194th General Court)",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "Placed on file",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://malegislature.gov/Bills/194/SD4394",
+   "category": "water-resources",
+   "category_name": "Water Resources",
+   "categories": [
+    "water-resources"
+   ],
+   "topics": [
+    "Water Resources"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
    "jurisdiction": "state",
    "state": "CA",
@@ -518,33 +545,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-18",
    "changed_on": "2026-11-18",
-   "change": null
-  },
-  {
-   "id": "790698fd-bf2d-4c66-9118-418303f1c54b",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "SB 1211",
-   "title": "Water supply: quality and standards; drinking water compliance information; require to be available to the public. Amends sec. 19 of 1976 PA 399 (MCL 325.1019) & adds sec. 19b.",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "REFERRED TO COMMITTEE ON ENERGY AND ENVIRONMENT",
-   "latest_action_date": "2026-10-14",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1211",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources"
-   ],
-   "topics": [
-    "Water Resources"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-15",
-   "changed_on": "2026-10-15",
    "change": null
   },
   {
@@ -738,7 +738,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "change": "new"
+   "change": null
   },
   {
    "id": "16c4b56f-1742-4f60-b00e-0712d9333c04",
@@ -765,7 +765,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "change": "new"
+   "change": null
   },
   {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
@@ -1195,9 +1195,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-07",
    "changed_on": "2026-12-07",
-   "first_seen": "2026-12-07"
+   "change": "new"
   },
   {
    "id": "b2a396a5-7f86-478c-94cb-79debbad13f9",
@@ -1222,9 +1222,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-07",
    "changed_on": "2026-12-07",
-   "first_seen": "2026-12-07"
+   "change": "new"
   },
   {
    "id": "12b9b603-2686-468e-81e8-ef53b6f70a57",
@@ -1278,7 +1278,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-05",
    "changed_on": "2026-12-05",
-   "change": "new"
+   "change": null
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1305,8 +1305,7 @@
    "classification": "auto-title",
    "first_seen": "2026-11-30",
    "changed_on": "2026-12-05",
-   "change": "moved",
-   "previous_status_label": "Introduced"
+   "change": null
   },
   {
    "id": "8ec28330-372e-4fe8-8e58-9326694cadbc",
