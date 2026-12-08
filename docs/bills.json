@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-08T00:27:18+00:00",
+ "generated_at": "2026-12-08T22:19:58+00:00",
  "states": "all",
  "categories": [
   {
@@ -404,9 +404,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-08",
    "changed_on": "2026-12-08",
-   "first_seen": "2026-12-08"
+   "change": "new"
   },
   {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
@@ -1146,6 +1146,33 @@
    "change": null
   },
   {
+   "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0890",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "Transmitted to Mayor, Response Due on Dec 22, 2026",
+   "latest_action_date": "2026-12-08",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-08",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
    "jurisdiction": "state",
    "state": "MA",
@@ -1277,33 +1304,6 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-05",
-   "changed_on": "2026-12-05",
-   "change": null
-  },
-  {
-   "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "B 26-0891",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "First Reading",
-   "latest_action_date": "2026-12-01",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-30",
    "changed_on": "2026-12-05",
    "change": null
   },
