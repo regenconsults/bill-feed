@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-09T07:35:56+00:00",
+ "generated_at": "2026-12-10T01:25:23+00:00",
  "states": "all",
  "categories": [
   {
@@ -26,7 +26,7 @@
   {
    "slug": "materials-circularity",
    "name": "Materials & Circularity",
-   "count": 7
+   "count": 6
   },
   {
    "slug": "nature-biodiversity",
@@ -73,8 +73,7 @@
    "classification": "auto-title",
    "first_seen": "2026-10-25",
    "changed_on": "2026-12-07",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "4964b8b4-affc-4494-b234-876e09d40422",
@@ -238,7 +237,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-07",
    "changed_on": "2026-12-07",
-   "change": "new"
+   "change": null
   },
   {
    "id": "8caac531-8aef-4077-9482-786d73d75c5a",
@@ -382,6 +381,33 @@
    "change": null
   },
   {
+   "id": "40b13795-514e-41e3-9114-1a1567bd475c",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 3081",
+   "title": "Requires DEP to establish program to map stormwater infrastructure.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": "2026-01-13",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3081",
+   "category": "water-resources",
+   "category_name": "Water Resources",
+   "categories": [
+    "water-resources"
+   ],
+   "topics": [
+    "Water Resources"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-10",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "9ab40daf-dcd8-448d-9243-e69c74c60d9c",
    "jurisdiction": "state",
    "state": "MA",
@@ -407,6 +433,33 @@
    "first_seen": "2026-12-08",
    "changed_on": "2026-12-08",
    "change": "new"
+  },
+  {
+   "id": "3eb30646-67b9-434d-bc78-ff17fd3b0d68",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 3078",
+   "title": "Requires DEP to establish online flood, rainfall, river level, and sewer capacity dashboard.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": "2026-01-13",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3078",
+   "category": "water-resources",
+   "category_name": "Water Resources",
+   "categories": [
+    "water-resources"
+   ],
+   "topics": [
+    "Water Resources"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-10",
+   "first_seen": "2026-12-10"
   },
   {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
@@ -460,62 +513,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "a480119f-354c-4da8-8a36-5419515d9633",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 4980",
-   "title": "Requires DEP to establish online reporting system for schools and child care centers to report test results concerning lead in drinking water.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4980",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources"
-   ],
-   "topics": [
-    "Water Resources"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-03",
-   "changed_on": "2026-12-03",
-   "change": null
-  },
-  {
-   "id": "128e2a56-2d6e-46ac-bd88-da37da9c6930",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "SR 112",
-   "title": "Urges EPA to adopt drinking water standard for microplastics and nanoplastics.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-23",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/SR112",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources",
-    "materials-circularity"
-   ],
-   "topics": [
-    "Water Resources",
-    "Materials & Circularity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-24",
-   "changed_on": "2026-11-24",
    "change": null
   },
   {
@@ -876,6 +873,34 @@
    "change": null
   },
   {
+   "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 5007",
+   "title": "Provides gross income tax deduction for amounts paid to taxpayers for sale of certain real property interests for conservation purposes; authorizes carryforward of allowable deduction for 15 years.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Referred to Senate Budget and Appropriations Committee",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5007",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-12-03",
+   "change": "moved",
+   "changed_on": "2026-12-10",
+   "previous_status_label": "In committee"
+  },
+  {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
    "jurisdiction": "state",
    "state": "CA",
@@ -927,33 +952,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5007",
-   "title": "Provides gross income tax deduction for amounts paid to taxpayers for sale of certain real property interests for conservation purposes; authorizes carryforward of allowable deduction for 15 years.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5007",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-03",
-   "changed_on": "2026-12-03",
    "change": null
   },
   {
@@ -1146,6 +1144,33 @@
    "change": null
   },
   {
+   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 933",
+   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "RULES SUSPENDED FOR IMMEDIATE CONSIDERATION",
+   "latest_action_date": "2026-12-09",
+   "upcoming": false,
+   "introduced": "2026-04-23",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-10",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
    "jurisdiction": "state",
    "state": "DC",
@@ -1173,6 +1198,60 @@
    "change": "new"
   },
   {
+   "id": "dc8a6ff4-c8db-432e-adcf-56889d9de63a",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5874",
+   "title": "Authorizes renewable energy systems on preserved farmland to provide power or heat to adjacent properties, under certain conditions.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced, Referred to Assembly Agriculture and Natural Resources Committee",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5874",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-10",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 4828",
+   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Referred to Senate Budget and Appropriations Committee",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4828",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-10",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
    "jurisdiction": "state",
    "state": "MA",
@@ -1198,60 +1277,6 @@
    "first_seen": "2026-12-04",
    "changed_on": "2026-12-04",
    "change": null
-  },
-  {
-   "id": "bfbb3075-38d3-4742-8003-52560c332951",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5694",
-   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Reported and Referred to Assembly Appropriations Committee",
-   "latest_action_date": "2026-12-03",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-07",
-   "changed_on": "2026-12-07",
-   "change": "new"
-  },
-  {
-   "id": "b2a396a5-7f86-478c-94cb-79debbad13f9",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5853",
-   "title": "Amends Fiscal Year 2027 annual appropriations act to appropriate monies from Global Warming Solutions Fund for residential ratepayer relief by December 31, 2026.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
-   "latest_action_date": "2026-12-03",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5853",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-07",
-   "changed_on": "2026-12-07",
-   "change": "new"
   },
   {
    "id": "12b9b603-2686-468e-81e8-ef53b6f70a57",
@@ -1440,33 +1465,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-12",
    "changed_on": "2026-11-12",
-   "change": null
-  },
-  {
-   "id": "77e4412f-0842-4ddc-8872-66de371e36b2",
-   "jurisdiction": "state",
-   "state": "VA",
-   "bill": "SB 4001",
-   "title": "Virginia Clean Energy & Community Flood Preparedness Act; repeal; electric utility customer credit.",
-   "session": "2026S1",
-   "status": "died_on_adjournment",
-   "status_label": "Died on adjournment",
-   "latest_action": "Referred to Committee on Agriculture, Conservation and Natural Resources",
-   "latest_action_date": "2026-10-21",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://lis.virginia.gov/bill-details/20262/SB4001",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-10-23",
-   "changed_on": "2026-10-23",
    "change": null
   }
  ]
