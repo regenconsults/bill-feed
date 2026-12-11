@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-10T01:25:23+00:00",
+ "generated_at": "2026-12-11T04:17:50+00:00",
  "states": "all",
  "categories": [
   {
@@ -403,9 +403,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-10",
    "changed_on": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "change": "new"
   },
   {
    "id": "9ab40daf-dcd8-448d-9243-e69c74c60d9c",
@@ -432,22 +432,22 @@
    "classification": "auto-title",
    "first_seen": "2026-12-08",
    "changed_on": "2026-12-08",
-   "change": "new"
+   "change": null
   },
   {
-   "id": "3eb30646-67b9-434d-bc78-ff17fd3b0d68",
+   "id": "2e71b726-f5ec-4aad-b080-bfe38ccd2b33",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 3078",
-   "title": "Requires DEP to establish online flood, rainfall, river level, and sewer capacity dashboard.",
+   "bill": "A 5873",
+   "title": "Establishes Water Conservation and Reuse Study Commission.",
    "session": "222",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "Reported out of Asm. Comm. with Amendments, and Referred to Assembly Appropriations Committee",
+   "latest_action": "Introduced, Referred to Assembly Environment and Solid Waste Committee",
    "latest_action_date": "2026-12-07",
    "upcoming": false,
-   "introduced": "2026-01-13",
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A3078",
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5873",
    "category": "water-resources",
    "category_name": "Water Resources",
    "categories": [
@@ -458,8 +458,8 @@
    ],
    "classification": "auto-title",
    "change": "new",
-   "changed_on": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "changed_on": "2026-12-11",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
@@ -711,19 +711,19 @@
    "change": null
   },
   {
-   "id": "03b14c1a-f5fd-46cf-b575-08cc77d578d7",
+   "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
    "jurisdiction": "state",
    "state": "MI",
-   "bill": "SB 1244",
-   "title": "Marihuana: other; 2018 IL 1; make subject to the electronic smoking device recycling act. Amends sec. 4 of 2018 IL 1 (MCL 333.27954).   TIE BAR WITH: SB 1242'26,  SB 1243'26,  SB 1245'26",
+   "bill": "SB 1251",
+   "title": "Environmental protection: recycling and waste utilization; mattress recycling standards; provide for.  TIE BAR WITH: SB 1250'26",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
-   "latest_action_date": "2026-12-03",
+   "latest_action": "REFERRED TO COMMITTEE ON NATURAL RESOURCES AND AGRICULTURE",
+   "latest_action_date": "2026-12-09",
    "upcoming": false,
    "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1244",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1251",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
    "categories": [
@@ -733,24 +733,24 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-05",
-   "changed_on": "2026-12-05",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-11",
+   "first_seen": "2026-12-11"
   },
   {
-   "id": "16c4b56f-1742-4f60-b00e-0712d9333c04",
+   "id": "f66700bd-52b6-4328-816e-36eebfee8f3d",
    "jurisdiction": "state",
    "state": "MI",
-   "bill": "SB 1242",
-   "title": "Trade: business regulation; recycling and collection programs for electronic smoking devices; require certain producers and retailers to implement. Creates new act.   TIE BAR WITH: SB 1243'26,  SB 1244'26,  SB 1245'26",
+   "bill": "SB 1250",
+   "title": "Environmental protection: recycling and waste utilization; mattress recycling standards; provide for.  TIE BAR WITH: SB 1251'26",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "REFERRED TO COMMITTEE ON REGULATORY AFFAIRS",
-   "latest_action_date": "2026-12-03",
+   "latest_action": "REFERRED TO COMMITTEE ON NATURAL RESOURCES AND AGRICULTURE",
+   "latest_action_date": "2026-12-09",
    "upcoming": false,
    "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1242",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1250",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
    "categories": [
@@ -760,9 +760,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-05",
-   "changed_on": "2026-12-05",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-11",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
@@ -896,8 +896,36 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-03",
-   "change": "moved",
    "changed_on": "2026-12-10",
+   "change": "moved",
+   "previous_status_label": "In committee"
+  },
+  {
+   "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 5040",
+   "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
+   "session": "222",
+   "status": "introduced",
+   "status_label": "Introduced",
+   "latest_action": "Reported from Senate Committee, 2nd Reading",
+   "latest_action_date": "2026-12-07",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-12-03",
+   "change": "moved",
+   "changed_on": "2026-12-11",
    "previous_status_label": "In committee"
   },
   {
@@ -952,33 +980,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5040",
-   "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-03",
-   "changed_on": "2026-12-03",
    "change": null
   },
   {
@@ -1150,9 +1151,9 @@
    "bill": "SB 933",
    "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "RULES SUSPENDED FOR IMMEDIATE CONSIDERATION",
+   "status": "passed_one_chamber",
+   "status_label": "Passed one chamber",
+   "latest_action": "PASSED ROLL CALL # 276 YEAS 33 NAYS 0 EXCUSED 5 NOT VOTING 0",
    "latest_action_date": "2026-12-09",
    "upcoming": false,
    "introduced": "2026-04-23",
@@ -1166,9 +1167,10 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
-   "changed_on": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-10",
+   "change": "moved",
+   "changed_on": "2026-12-11",
+   "previous_status_label": "In committee"
   },
   {
    "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
@@ -1195,7 +1197,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-08",
    "changed_on": "2026-12-08",
-   "change": "new"
+   "change": null
   },
   {
    "id": "dc8a6ff4-c8db-432e-adcf-56889d9de63a",
@@ -1220,9 +1222,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-10",
    "changed_on": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "change": "new"
   },
   {
    "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
@@ -1247,9 +1249,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-10",
    "changed_on": "2026-12-10",
-   "first_seen": "2026-12-10"
+   "change": "new"
   },
   {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
