@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-11T04:17:50+00:00",
+ "generated_at": "2026-12-12T04:04:16+00:00",
  "states": "all",
  "categories": [
   {
@@ -457,9 +457,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "first_seen": "2026-12-11"
+   "change": "new"
   },
   {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
@@ -733,9 +733,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "first_seen": "2026-12-11"
+   "change": "new"
   },
   {
    "id": "f66700bd-52b6-4328-816e-36eebfee8f3d",
@@ -760,9 +760,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "first_seen": "2026-12-11"
+   "change": "new"
   },
   {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
@@ -873,6 +873,33 @@
    "change": null
   },
   {
+   "id": "7076090d-cff3-43e9-8b79-d39d03f2d959",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5740",
+   "title": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
+   "latest_action_date": "2026-12-10",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5740",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-12",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
    "jurisdiction": "state",
    "state": "NJ",
@@ -898,34 +925,6 @@
    "first_seen": "2026-12-03",
    "changed_on": "2026-12-10",
    "change": "moved",
-   "previous_status_label": "In committee"
-  },
-  {
-   "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5040",
-   "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
-   "session": "222",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "Reported from Senate Committee, 2nd Reading",
-   "latest_action_date": "2026-12-07",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-03",
-   "change": "moved",
-   "changed_on": "2026-12-11",
    "previous_status_label": "In committee"
   },
   {
@@ -1145,6 +1144,33 @@
    "change": null
   },
   {
+   "id": "62096dfc-c6b2-40d7-86da-ae19f382d2e5",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5927",
+   "title": "Amends Fiscal Year 2027 annual appropriations act to appropriate monies from Global Warming Solutions Fund to Clean Energy Fund for residential ratepayer relief by June 30, 2027.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
+   "latest_action_date": "2026-12-10",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5927",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-12",
+   "first_seen": "2026-12-12"
+  },
+  {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
    "jurisdiction": "state",
    "state": "MI",
@@ -1168,8 +1194,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-10",
-   "change": "moved",
    "changed_on": "2026-12-11",
+   "change": "moved",
    "previous_status_label": "In committee"
   },
   {
@@ -1213,33 +1239,6 @@
    "upcoming": false,
    "introduced": null,
    "url": "https://www.njleg.state.nj.us/bill-search/2026/A5874",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-10",
-   "changed_on": "2026-12-10",
-   "change": "new"
-  },
-  {
-   "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 4828",
-   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to Senate Budget and Appropriations Committee",
-   "latest_action_date": "2026-12-07",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4828",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
