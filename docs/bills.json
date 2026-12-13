@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-12T04:04:16+00:00",
+ "generated_at": "2026-12-13T02:41:16+00:00",
  "states": "all",
  "categories": [
   {
@@ -405,7 +405,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-10",
    "changed_on": "2026-12-10",
-   "change": "new"
+   "change": null
   },
   {
    "id": "9ab40daf-dcd8-448d-9243-e69c74c60d9c",
@@ -895,9 +895,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-12",
    "changed_on": "2026-12-12",
-   "first_seen": "2026-12-12"
+   "change": "new"
   },
   {
    "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
@@ -924,8 +924,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-03",
    "changed_on": "2026-12-10",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1166,9 +1165,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-12",
    "changed_on": "2026-12-12",
-   "first_seen": "2026-12-12"
+   "change": "new"
   },
   {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
@@ -1250,7 +1249,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-10",
    "changed_on": "2026-12-10",
-   "change": "new"
+   "change": null
   },
   {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
