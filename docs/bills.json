@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-13T02:41:16+00:00",
+ "generated_at": "2026-12-14T02:26:53+00:00",
  "states": "all",
  "categories": [
   {
@@ -459,7 +459,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "change": "new"
+   "change": null
   },
   {
    "id": "5e17aca1-b9b3-4458-a495-42e469cdfdf5",
@@ -735,7 +735,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "change": "new"
+   "change": null
   },
   {
    "id": "f66700bd-52b6-4328-816e-36eebfee8f3d",
@@ -762,7 +762,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-11",
    "changed_on": "2026-12-11",
-   "change": "new"
+   "change": null
   },
   {
    "id": "0fc8fbee-b66a-43dd-82ac-a972008c511c",
@@ -1194,8 +1194,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-10",
    "changed_on": "2026-12-11",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
