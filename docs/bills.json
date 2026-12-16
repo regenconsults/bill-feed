@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-15T08:26:18+00:00",
+ "generated_at": "2026-12-16T05:02:50+00:00",
  "states": "all",
  "categories": [
   {
@@ -403,9 +403,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "first_seen": "2026-12-15"
+   "change": "new"
   },
   {
    "id": "40b13795-514e-41e3-9114-1a1567bd475c",
@@ -871,19 +871,19 @@
    "change": null
   },
   {
-   "id": "7076090d-cff3-43e9-8b79-d39d03f2d959",
+   "id": "3b77e6bf-e841-496c-94e4-463880d0f112",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 5740",
-   "title": "Increases amount of certain grant funds available to local governments and non-profit organizations for recreation and conservation purposes.",
+   "bill": "A 5943",
+   "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
    "session": "222",
    "status": "in_committee",
    "status_label": "In committee",
    "latest_action": "Reported out of Assembly Committee, 2nd Reading",
-   "latest_action_date": "2026-12-10",
+   "latest_action_date": "2026-12-14",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5740",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5943",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -893,24 +893,24 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-12",
-   "changed_on": "2026-12-12",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
-   "id": "20fcb0ae-5f43-48b2-9804-9fff71fef626",
+   "id": "a35de192-5cb9-4909-8fb0-5ca8a9dcb2ca",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "S 5007",
-   "title": "Provides gross income tax deduction for amounts paid to taxpayers for sale of certain real property interests for conservation purposes; authorizes carryforward of allowable deduction for 15 years.",
+   "bill": "A 5941",
+   "title": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses.",
    "session": "222",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "Referred to Senate Budget and Appropriations Committee",
-   "latest_action_date": "2026-12-07",
+   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
+   "latest_action_date": "2026-12-14",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5007",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5941",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -920,9 +920,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-03",
-   "changed_on": "2026-12-10",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1141,6 +1141,88 @@
    "change": null
   },
   {
+   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 933",
+   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "referred to Committee on Transportation and Infrastructure",
+   "latest_action_date": "2026-12-15",
+   "upcoming": false,
+   "introduced": "2026-04-23",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-12-10",
+   "change": "moved",
+   "changed_on": "2026-12-16",
+   "previous_status_label": "Passed one chamber"
+  },
+  {
+   "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0602",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "Transmitted to Mayor, Response Due on Dec 30, 2026",
+   "latest_action_date": "2026-12-15",
+   "upcoming": false,
+   "introduced": "2026-02-24",
+   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "bfbb3075-38d3-4742-8003-52560c332951",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "A 5694",
+   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
+   "latest_action_date": "2026-12-14",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "35706d0c-4ab0-489a-a0b7-979065c014b6",
    "jurisdiction": "state",
    "state": "NJ",
@@ -1163,9 +1245,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "first_seen": "2026-12-15"
+   "change": "new"
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
@@ -1190,9 +1272,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "first_seen": "2026-12-15"
+   "change": "new"
   },
   {
    "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
@@ -1217,90 +1299,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "62096dfc-c6b2-40d7-86da-ae19f382d2e5",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5927",
-   "title": "Amends Fiscal Year 2027 annual appropriations act to appropriate monies from Global Warming Solutions Fund to Clean Energy Fund for residential ratepayer relief by June 30, 2027.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced, Referred to Assembly Telecommunications and Utilities Committee",
-   "latest_action_date": "2026-12-10",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5927",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-12",
-   "changed_on": "2026-12-12",
-   "change": null
-  },
-  {
-   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "SB 933",
-   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "passed_one_chamber",
-   "status_label": "Passed one chamber",
-   "latest_action": "PASSED ROLL CALL # 276 YEAS 33 NAYS 0 EXCUSED 5 NOT VOTING 0",
-   "latest_action_date": "2026-12-09",
-   "upcoming": false,
-   "introduced": "2026-04-23",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-10",
-   "changed_on": "2026-12-11",
-   "change": null
-  },
-  {
-   "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "B 26-0890",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "enrolled",
-   "status_label": "Enrolled",
-   "latest_action": "Transmitted to Mayor, Response Due on Dec 22, 2026",
-   "latest_action_date": "2026-12-08",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-08",
-   "changed_on": "2026-12-08",
-   "change": null
+   "change": "new"
   },
   {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
