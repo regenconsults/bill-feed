@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-16T05:02:50+00:00",
+ "generated_at": "2026-12-16T20:16:28+00:00",
  "states": "all",
  "categories": [
   {
@@ -31,7 +31,7 @@
   {
    "slug": "nature-biodiversity",
    "name": "Nature & Biodiversity",
-   "count": 8
+   "count": 7
   },
   {
    "slug": "environmental-justice",
@@ -41,7 +41,7 @@
   {
    "slug": "infrastructure-resilience",
    "name": "Infrastructure & Resilience",
-   "count": 17
+   "count": 16
   }
  ],
  "attribution": "Bill data via Bill Commons (billcommons.org), sourced from official state legislative records and Open States.",
@@ -543,19 +543,19 @@
    "change": null
   },
   {
-   "id": "034a9ed8-69d8-4419-9a33-1aabd547c230",
+   "id": "5fd29945-1067-475c-bc2f-5e4d8dfb994f",
    "jurisdiction": "state",
    "state": "MI",
-   "bill": "HB 6027",
-   "title": "Land use: zoning and growth management; short-term rentals; clarify prohibition on total ban of. Amends sec. 207 of 2006 PA 110 (MCL 125.3207).   TIE BAR WITH: HB 6026'26",
+   "bill": "HB 6557",
+   "title": "Land use: zoning and growth management; pilot project for a development rights market program; create.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "referred to second reading",
-   "latest_action_date": "2026-12-01",
+   "latest_action": "bill electronically reproduced 12/15/2026",
+   "latest_action_date": "2026-12-16",
    "upcoming": false,
-   "introduced": "2026-06-02",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6027",
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6557",
    "category": "land-use",
    "category_name": "Land Use & Development",
    "categories": [
@@ -565,9 +565,36 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-02",
-   "changed_on": "2026-12-02",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "40a05f94-e33d-426b-8dfb-133b3df751b1",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "HB 6529",
+   "title": "Economic development: brownfield redevelopment authority; capture of a library millage; prohibit.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "bill electronically reproduced 12/15/2026",
+   "latest_action_date": "2026-12-16",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6529",
+   "category": "land-use",
+   "category_name": "Land Use & Development",
+   "categories": [
+    "land-use"
+   ],
+   "topics": [
+    "Land Use & Development"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
@@ -648,37 +675,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-21",
    "changed_on": "2026-11-21",
-   "change": null
-  },
-  {
-   "id": "3b580269-dd96-4016-8f39-9b20622d6c73",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "HB 6486",
-   "title": "Land use: farmland and open space; withdrawal of farmland from the farmland and open space preservation program; require for commercial solar use. Amends secs. 36103, 36104e & 36110 of 1994 PA 451 (MCL 324.36103 et seq.).",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "bill electronically reproduced 11/12/2026",
-   "latest_action_date": "2026-11-17",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6486",
-   "category": "land-use",
-   "category_name": "Land Use & Development",
-   "categories": [
-    "land-use",
-    "nature-biodiversity",
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Land Use & Development",
-    "Nature & Biodiversity",
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-13",
-   "changed_on": "2026-11-13",
    "change": null
   },
   {
@@ -893,9 +889,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "a35de192-5cb9-4909-8fb0-5ca8a9dcb2ca",
@@ -920,9 +916,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1141,19 +1137,19 @@
    "change": null
   },
   {
-   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
+   "id": "0d97a3b6-a971-4757-9c54-3571abbd4947",
    "jurisdiction": "state",
    "state": "MI",
-   "bill": "SB 933",
-   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
+   "bill": "HB 6556",
+   "title": "Vehicles: registration; electric vehicle registration fee; modify.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "referred to Committee on Transportation and Infrastructure",
-   "latest_action_date": "2026-12-15",
+   "latest_action": "bill electronically reproduced 12/15/2026",
+   "latest_action_date": "2026-12-16",
    "upcoming": false,
-   "introduced": "2026-04-23",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6556",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
@@ -1163,10 +1159,36 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-10",
-   "change": "moved",
+   "change": "new",
    "changed_on": "2026-12-16",
-   "previous_status_label": "Passed one chamber"
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "370b3fad-06df-4359-8511-2d7f493ebbc5",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "HB 6558",
+   "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "bill electronically reproduced 12/15/2026",
+   "latest_action_date": "2026-12-16",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6558",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-16",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
@@ -1182,6 +1204,33 @@
    "upcoming": false,
    "introduced": "2026-02-24",
    "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-12-16",
+   "changed_on": "2026-12-16",
+   "change": "new"
+  },
+  {
+   "id": "59b1094f-4ebd-42e9-9a86-8d71b138c19d",
+   "jurisdiction": "state",
+   "state": "OH",
+   "bill": "SB 281",
+   "title": "Allow county comm to award a franchise for public transit system",
+   "session": "2025-2026 Regular Session (136th General Assembly)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Reported - Substitute",
+   "latest_action_date": "2026-12-15",
+   "upcoming": false,
+   "introduced": "2025-10-07",
+   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
@@ -1218,9 +1267,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "35706d0c-4ab0-489a-a0b7-979065c014b6",
@@ -1409,60 +1458,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-21",
    "changed_on": "2026-11-21",
-   "change": null
-  },
-  {
-   "id": "74a95197-5c20-460c-8654-3a9d71c93159",
-   "jurisdiction": "state",
-   "state": "OH",
-   "bill": "HB 970",
-   "title": "Prevent PUCO from approving utility rate increases for 12 months",
-   "session": "2025-2026 Regular Session (136th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to committee",
-   "latest_action_date": "2026-11-10",
-   "upcoming": false,
-   "introduced": "2026-07-01",
-   "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/hb970/",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-11",
-   "changed_on": "2026-11-11",
-   "change": null
-  },
-  {
-   "id": "5d19e5f1-b135-4229-afb6-90c750d2c658",
-   "jurisdiction": "state",
-   "state": "OH",
-   "bill": "HB 995",
-   "title": "Prohibit state agency providing free electric vehicle charging",
-   "session": "2025-2026 Regular Session (136th General Assembly)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Referred to committee",
-   "latest_action_date": "2026-11-10",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.legislature.ohio.gov/legislation/136/hb995",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-12",
-   "changed_on": "2026-11-12",
    "change": null
   }
  ]
