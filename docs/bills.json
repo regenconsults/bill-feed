@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-16T20:16:28+00:00",
+ "generated_at": "2026-12-17T03:09:28+00:00",
  "states": "all",
  "categories": [
   {
@@ -547,7 +547,7 @@
    "jurisdiction": "state",
    "state": "MI",
    "bill": "HB 6557",
-   "title": "Land use: zoning and growth management; pilot project for a development rights market program; create.",
+   "title": "Land use: zoning and growth management; pilot project for a development rights market program; create. Creates new act.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
@@ -565,16 +565,16 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "40a05f94-e33d-426b-8dfb-133b3df751b1",
    "jurisdiction": "state",
    "state": "MI",
    "bill": "HB 6529",
-   "title": "Economic development: brownfield redevelopment authority; capture of a library millage; prohibit.",
+   "title": "Economic development: brownfield redevelopment authority; capture of a library millage; prohibit. Amends secs. 2 & 4 of 1996 PA 381 (MCL 125.2652 & 125.2654).",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
@@ -592,9 +592,9 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
@@ -1141,7 +1141,7 @@
    "jurisdiction": "state",
    "state": "MI",
    "bill": "HB 6556",
-   "title": "Vehicles: registration; electric vehicle registration fee; modify.",
+   "title": "Vehicles: registration; electric vehicle registration fee; modify. Amends sec. 801 of 1949 PA 300 (MCL 257.801) & adds sec. 801d.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
@@ -1159,16 +1159,16 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "370b3fad-06df-4359-8511-2d7f493ebbc5",
    "jurisdiction": "state",
    "state": "MI",
    "bill": "HB 6558",
-   "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers.",
+   "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers. Amends sec. 2 of 1941 PA 205 (MCL 252.52).",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
@@ -1186,9 +1186,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
@@ -1240,9 +1240,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "first_seen": "2026-12-16"
+   "change": "new"
   },
   {
    "id": "bfbb3075-38d3-4742-8003-52560c332951",
