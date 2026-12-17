@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-17T03:09:28+00:00",
+ "generated_at": "2026-12-17T17:12:17+00:00",
  "states": "all",
  "categories": [
   {
@@ -894,11 +894,11 @@
    "change": "new"
   },
   {
-   "id": "a35de192-5cb9-4909-8fb0-5ca8a9dcb2ca",
+   "id": "704a63b7-08ac-4227-87b1-d3f52be2cc65",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 5941",
-   "title": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses.",
+   "bill": "A 5944",
+   "title": "Appropriates $38.15 million from constitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
    "session": "222",
    "status": "in_committee",
    "status_label": "In committee",
@@ -906,7 +906,7 @@
    "latest_action_date": "2026-12-14",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5941",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5944",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -916,9 +916,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": "new"
+   "change": "new",
+   "changed_on": "2026-12-17",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1137,6 +1137,60 @@
    "change": null
   },
   {
+   "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0890",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "enacted",
+   "status_label": "Enacted",
+   "latest_action": "Enacted without Mayor's Signature with Act Number A26-0509, Expires on Mar 23, 2027",
+   "latest_action_date": "2026-12-23",
+   "upcoming": true,
+   "introduced": null,
+   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
+   "jurisdiction": "state",
+   "state": "DC",
+   "bill": "B 26-0891",
+   "title": "Guiding Renewable Interconnection and Distribution (GRID) Temporary Amendment Act of 2026",
+   "session": "Council Period 26 (2025-2026)",
+   "status": "introduced",
+   "status_label": "Introduced",
+   "latest_action": "Final Reading",
+   "latest_action_date": "2026-12-16",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-17",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "0d97a3b6-a971-4757-9c54-3571abbd4947",
    "jurisdiction": "state",
    "state": "MI",
@@ -1177,33 +1231,6 @@
    "upcoming": false,
    "introduced": null,
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6558",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": "new"
-  },
-  {
-   "id": "4eef0162-b6f4-473f-bb48-79f453bb404a",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "B 26-0602",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "enrolled",
-   "status_label": "Enrolled",
-   "latest_action": "Transmitted to Mayor, Response Due on Dec 30, 2026",
-   "latest_action_date": "2026-12-15",
-   "upcoming": false,
-   "introduced": "2026-02-24",
-   "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
@@ -1312,33 +1339,6 @@
    "upcoming": false,
    "introduced": null,
    "url": "https://malegislature.gov/Bills/194/HD6631",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-15",
-   "changed_on": "2026-12-15",
-   "change": "new"
-  },
-  {
-   "id": "8a1c9a9e-9225-4922-ba57-a4f43086d5a1",
-   "jurisdiction": "state",
-   "state": "DC",
-   "bill": "PR 26-0847",
-   "title": "Guiding Renewable Interconnection and Distribution (GRID) Emergency Declaration Resolution of 2026",
-   "session": "Council Period 26 (2025-2026)",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Resolution R26-0550, Effective from Dec 01, 2026 Published in DC Register Vol 73 and Page 015470",
-   "latest_action_date": "2026-12-11",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/6/26",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
