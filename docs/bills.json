@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-17T17:12:17+00:00",
+ "generated_at": "2026-12-18T02:03:32+00:00",
  "states": "all",
  "categories": [
   {
@@ -405,7 +405,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "change": "new"
+   "change": null
   },
   {
    "id": "40b13795-514e-41e3-9114-1a1567bd475c",
@@ -916,9 +916,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-17",
    "changed_on": "2026-12-17",
-   "first_seen": "2026-12-17"
+   "change": "new"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1159,9 +1159,36 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-17",
    "changed_on": "2026-12-17",
-   "first_seen": "2026-12-17"
+   "change": "new"
+  },
+  {
+   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 933",
+   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "ORDERED ENROLLED",
+   "latest_action_date": "2026-12-16",
+   "upcoming": false,
+   "introduced": "2026-04-23",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1186,9 +1213,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-17",
    "changed_on": "2026-12-17",
-   "first_seen": "2026-12-17"
+   "change": "new"
   },
   {
    "id": "0d97a3b6-a971-4757-9c54-3571abbd4947",
@@ -1204,33 +1231,6 @@
    "upcoming": false,
    "introduced": null,
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6556",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": "new"
-  },
-  {
-   "id": "370b3fad-06df-4359-8511-2d7f493ebbc5",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "HB 6558",
-   "title": "Transportation: other; electric vehicle charging port; allow the construction and maintenance of charging ports at rest areas or travel information centers. Amends sec. 2 of 1941 PA 205 (MCL 252.52).",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "bill electronically reproduced 12/15/2026",
-   "latest_action_date": "2026-12-16",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6558",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
@@ -1323,7 +1323,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "change": "new"
+   "change": null
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
@@ -1350,7 +1350,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "change": "new"
+   "change": null
   },
   {
    "id": "429f0847-8848-41c9-b753-9176958d9b60",
