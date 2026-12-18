@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-18T02:03:32+00:00",
+ "generated_at": "2026-12-18T16:43:14+00:00",
  "states": "all",
  "categories": [
   {
@@ -213,6 +213,35 @@
    "change": null
   },
   {
+   "id": "2bb4a11b-10c0-428b-aa80-d38c336de9d9",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "HB 6581",
+   "title": "Environmental protection: other; climate resiliency corps; create.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "bill electronically reproduced 12/17/2026",
+   "latest_action_date": "2026-12-17",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6581",
+   "category": "climate-emissions",
+   "category_name": "Climate & Emissions",
+   "categories": [
+    "climate-emissions",
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Climate & Emissions",
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
    "jurisdiction": "state",
    "state": "NJ",
@@ -352,33 +381,31 @@
    "change": null
   },
   {
-   "id": "cbffea9a-ee81-4f30-8f35-da9b98030a99",
+   "id": "4d30c74e-0505-47a7-b763-582b7e517bd6",
    "jurisdiction": "state",
-   "state": "MA",
-   "bill": "S 3137",
-   "title": "An Act providing for improved public access and climate resiliency on the Mystic River and increasing the utilization of the designated port area",
-   "session": "2025-2026 Regular Session (194th General Court)",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "Read second and ordered to a third reading",
-   "latest_action_date": "2026-11-19",
+   "state": "MI",
+   "bill": "HB 4192",
+   "title": "Environmental protection: permits; groundwater discharge permit requirements; modify. Amends sec. 3122 of 1994 PA 451 (MCL 324.3122).",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "bill ordered enrolled",
+   "latest_action_date": "2026-12-17",
    "upcoming": false,
-   "introduced": null,
-   "url": "https://malegislature.gov/Bills/194/S3137",
-   "category": "climate-emissions",
-   "category_name": "Climate & Emissions",
+   "introduced": "2025-03-11",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4192",
+   "category": "water-resources",
+   "category_name": "Water Resources",
    "categories": [
-    "climate-emissions",
-    "infrastructure-resilience"
+    "water-resources"
    ],
    "topics": [
-    "Climate & Emissions",
-    "Infrastructure & Resilience"
+    "Water Resources"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-11-04",
-   "changed_on": "2026-11-21",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -502,33 +529,6 @@
    "upcoming": false,
    "introduced": "2025-03-19",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB638",
-   "category": "water-resources",
-   "category_name": "Water Resources",
-   "categories": [
-    "water-resources"
-   ],
-   "topics": [
-    "Water Resources"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-02",
-   "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "06537652-54a0-4c4c-8414-75d9bc8025cd",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "AB 2132",
-   "title": "California Environmental Quality Act: exemption: groundwater recharge project.",
-   "session": "2025-2026 Regular Session",
-   "status": "dead",
-   "status_label": "Failed",
-   "latest_action": "From committee without further action.",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2132",
    "category": "water-resources",
    "category_name": "Water Resources",
    "categories": [
@@ -705,6 +705,33 @@
    "change": null
   },
   {
+   "id": "1bde72f1-15fa-4154-9ee9-0467c33386b4",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "HB 6576",
+   "title": "Environmental protection: recycling and waste utilization; packaging reduction and recycling requirements; create. Amends 1994 PA 451 (MCL 324.101 - 324.90106) by adding pt. 177.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "bill electronically reproduced 12/17/2026",
+   "latest_action_date": "2026-12-17",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6576",
+   "category": "materials-circularity",
+   "category_name": "Materials & Circularity",
+   "categories": [
+    "materials-circularity"
+   ],
+   "topics": [
+    "Materials & Circularity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
    "jurisdiction": "state",
    "state": "MI",
@@ -718,33 +745,6 @@
    "upcoming": false,
    "introduced": null,
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1251",
-   "category": "materials-circularity",
-   "category_name": "Materials & Circularity",
-   "categories": [
-    "materials-circularity"
-   ],
-   "topics": [
-    "Materials & Circularity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-11",
-   "changed_on": "2026-12-11",
-   "change": null
-  },
-  {
-   "id": "f66700bd-52b6-4328-816e-36eebfee8f3d",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "SB 1250",
-   "title": "Environmental protection: recycling and waste utilization; mattress recycling standards; provide for.  TIE BAR WITH: SB 1251'26",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "REFERRED TO COMMITTEE ON NATURAL RESOURCES AND AGRICULTURE",
-   "latest_action_date": "2026-12-09",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-1250",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
    "categories": [
@@ -867,19 +867,19 @@
    "change": null
   },
   {
-   "id": "3b77e6bf-e841-496c-94e4-463880d0f112",
+   "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 5943",
+   "bill": "S 5040",
    "title": "Appropriates $44,250,000 from constitutionally dedicated CBT revenues for recreation and conservation purposes to DEP for State capital and park development projects.",
    "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
-   "latest_action_date": "2026-12-14",
+   "status": "passed_both",
+   "status_label": "Passed legislature",
+   "latest_action": "Passed Assembly (Passed Both Houses) (72-2-0)",
+   "latest_action_date": "2026-12-17",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5943",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5040",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -889,24 +889,24 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": "new"
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
   },
   {
-   "id": "704a63b7-08ac-4227-87b1-d3f52be2cc65",
+   "id": "75da6776-5d53-487d-ad4d-bbbbd9a61284",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "A 5944",
-   "title": "Appropriates $38.15 million from constitutionally dedicated CBT revenues to DEP for State acquisition of lands for recreation and conservation purposes, including Blue Acres projects, and Green Acres and Blue Acres Program administrative costs.",
+   "bill": "S 5041",
+   "title": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses.",
    "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
-   "latest_action_date": "2026-12-14",
+   "status": "substituted",
+   "status_label": "Replaced by companion bill",
+   "latest_action": "Substituted by A5941",
+   "latest_action_date": "2026-12-17",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5944",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5041",
    "category": "nature-biodiversity",
    "category_name": "Nature & Biodiversity",
    "categories": [
@@ -916,9 +916,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-17",
-   "changed_on": "2026-12-17",
-   "change": "new"
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1164,6 +1164,33 @@
    "change": "new"
   },
   {
+   "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 4828",
+   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
+   "session": "222",
+   "status": "substituted",
+   "status_label": "Replaced by companion bill",
+   "latest_action": "Substituted by A5694",
+   "latest_action_date": "2026-12-17",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4828",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-18",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
    "jurisdiction": "state",
    "state": "MI",
@@ -1186,9 +1213,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
@@ -1258,33 +1285,6 @@
    "upcoming": false,
    "introduced": "2025-10-07",
    "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": "new"
-  },
-  {
-   "id": "bfbb3075-38d3-4742-8003-52560c332951",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "A 5694",
-   "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Reported out of Assembly Committee, 2nd Reading",
-   "latest_action_date": "2026-12-14",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
