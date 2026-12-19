@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T02:00:58+00:00",
+ "generated_at": "2026-12-19T15:48:15+00:00",
  "states": "all",
  "categories": [
   {
@@ -1191,6 +1191,33 @@
    "change": "new"
   },
   {
+   "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "S 5010",
+   "title": "Amends list of hazard mitigation and resilience projects approved for funding by NJ Infrastructure Bank under FY2027 Community Hazard Assistance Mitigation Program.",
+   "session": "222",
+   "status": "passed_both",
+   "status_label": "Passed legislature",
+   "latest_action": "Passed Assembly (Passed Both Houses) (74-0-0)",
+   "latest_action_date": "2026-12-17",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5010",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-19",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
    "jurisdiction": "state",
    "state": "MI",
@@ -1280,8 +1307,8 @@
    "session": "2025-2026 Regular Session (136th General Assembly)",
    "status": "in_committee",
    "status_label": "In committee",
-   "latest_action": "Reported - Substitute",
-   "latest_action_date": "2026-12-15",
+   "latest_action": "Failed passage",
+   "latest_action_date": "2026-12-16",
    "upcoming": false,
    "introduced": "2025-10-07",
    "url": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sb281/",
@@ -1295,35 +1322,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": null
-  },
-  {
-   "id": "35706d0c-4ab0-489a-a0b7-979065c014b6",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5093",
-   "title": "Requires certain warehouses and large load data centers to be constructed to include solar panels with battery storage and certain other technologies.",
-   "session": "222",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "Introduced in the Senate, Referred to Senate Environment and Energy Committee",
-   "latest_action_date": "2026-12-14",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5093",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-15",
-   "changed_on": "2026-12-15",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-19",
+   "previous_status_label": "In committee"
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
