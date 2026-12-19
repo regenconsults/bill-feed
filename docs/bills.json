@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-18T16:43:14+00:00",
+ "generated_at": "2026-12-19T02:00:58+00:00",
  "states": "all",
  "categories": [
   {
@@ -237,9 +237,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
@@ -403,9 +403,9 @@
     "Water Resources"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -567,7 +567,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "change": "new"
+   "change": null
   },
   {
    "id": "40a05f94-e33d-426b-8dfb-133b3df751b1",
@@ -594,7 +594,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "change": "new"
+   "change": null
   },
   {
    "id": "459dcfb1-0fb1-4987-9ffd-0d531f943f91",
@@ -727,9 +727,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
@@ -889,9 +889,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "75da6776-5d53-487d-ad4d-bbbbd9a61284",
@@ -916,9 +916,9 @@
     "Nature & Biodiversity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1186,9 +1186,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "first_seen": "2026-12-18"
+   "change": "new"
   },
   {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
@@ -1269,7 +1269,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "change": "new"
+   "change": null
   },
   {
    "id": "59b1094f-4ebd-42e9-9a86-8d71b138c19d",
@@ -1296,7 +1296,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-16",
    "changed_on": "2026-12-16",
-   "change": "new"
+   "change": null
   },
   {
    "id": "35706d0c-4ab0-489a-a0b7-979065c014b6",
