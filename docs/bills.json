@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-19T15:48:15+00:00",
+ "generated_at": "2026-12-20T01:48:38+00:00",
  "states": "all",
  "categories": [
   {
@@ -1161,7 +1161,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-17",
    "changed_on": "2026-12-17",
-   "change": "new"
+   "change": null
   },
   {
    "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
@@ -1213,9 +1213,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-19",
    "changed_on": "2026-12-19",
-   "first_seen": "2026-12-19"
+   "change": "new"
   },
   {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
@@ -1269,7 +1269,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-17",
    "changed_on": "2026-12-17",
-   "change": "new"
+   "change": null
   },
   {
    "id": "0d97a3b6-a971-4757-9c54-3571abbd4947",
@@ -1322,8 +1322,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-16",
-   "change": "moved",
    "changed_on": "2026-12-19",
+   "change": "moved",
    "previous_status_label": "In committee"
   },
   {
