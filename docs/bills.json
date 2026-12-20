@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-20T01:48:38+00:00",
+ "generated_at": "2026-12-20T16:03:09+00:00",
  "states": "all",
  "categories": [
   {
@@ -1164,19 +1164,19 @@
    "change": null
   },
   {
-   "id": "f2c0b388-e522-480f-91c1-3d9596490ee2",
+   "id": "bfbb3075-38d3-4742-8003-52560c332951",
    "jurisdiction": "state",
    "state": "NJ",
-   "bill": "S 4828",
+   "bill": "A 5694",
    "title": "Extends eligibility for sales and use tax exemption certificate program administered by EDA to include certain projects undertaken by clean energy product manufacturers.",
    "session": "222",
-   "status": "substituted",
-   "status_label": "Replaced by companion bill",
-   "latest_action": "Substituted by A5694",
+   "status": "passed_both",
+   "status_label": "Passed legislature",
+   "latest_action": "Passed Senate (Passed Both Houses) (35-4)",
    "latest_action_date": "2026-12-17",
    "upcoming": false,
    "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S4828",
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/A5694",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
@@ -1186,9 +1186,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
-   "change": "new"
+   "change": "new",
+   "changed_on": "2026-12-20",
+   "first_seen": "2026-12-20"
   },
   {
    "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
