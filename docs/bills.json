@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-20T16:03:09+00:00",
+ "generated_at": "2026-12-21T01:57:51+00:00",
  "states": "all",
  "categories": [
   {
@@ -239,7 +239,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "change": "new"
+   "change": null
   },
   {
    "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
@@ -405,7 +405,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "change": "new"
+   "change": null
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -729,7 +729,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "change": "new"
+   "change": null
   },
   {
    "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
@@ -867,6 +867,33 @@
    "change": null
   },
   {
+   "id": "14630271-e16f-4a2c-be2a-bb665ec3fee5",
+   "jurisdiction": "state",
+   "state": "NJ",
+   "bill": "AR 164",
+   "title": "Declares New Jersey's natural lands essential infrastructure; recognizes need for land conservation.",
+   "session": "222",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Introduced, Referred to Assembly Agriculture and Natural Resources Committee",
+   "latest_action_date": "2026-12-17",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://www.njleg.state.nj.us/bill-search/2026/AR164",
+   "category": "nature-biodiversity",
+   "category_name": "Nature & Biodiversity",
+   "categories": [
+    "nature-biodiversity"
+   ],
+   "topics": [
+    "Nature & Biodiversity"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-21",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
    "jurisdiction": "state",
    "state": "NJ",
@@ -891,34 +918,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "change": "new"
-  },
-  {
-   "id": "75da6776-5d53-487d-ad4d-bbbbd9a61284",
-   "jurisdiction": "state",
-   "state": "NJ",
-   "bill": "S 5041",
-   "title": "Appropriates $7,663,000 to DEP from constitutionally dedicated CBT revenues for grants to certain nonprofit entities to develop lands for recreation and conservation purposes, and for certain administrative expenses.",
-   "session": "222",
-   "status": "substituted",
-   "status_label": "Replaced by companion bill",
-   "latest_action": "Substituted by A5941",
-   "latest_action_date": "2026-12-17",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://www.njleg.state.nj.us/bill-search/2026/S5041",
-   "category": "nature-biodiversity",
-   "category_name": "Nature & Biodiversity",
-   "categories": [
-    "nature-biodiversity"
-   ],
-   "topics": [
-    "Nature & Biodiversity"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
-   "change": "new"
+   "change": null
   },
   {
    "id": "dedc5c13-3281-49ec-973a-d8ed9b442af8",
@@ -1186,9 +1186,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-20",
    "changed_on": "2026-12-20",
-   "first_seen": "2026-12-20"
+   "change": "new"
   },
   {
    "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
@@ -1242,7 +1242,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-18",
-   "change": "new"
+   "change": null
   },
   {
    "id": "536cfecb-f70d-4a4b-a59a-7e4355fc62c4",
