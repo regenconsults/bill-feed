@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-21T20:10:57+00:00",
+ "generated_at": "2026-12-22T03:47:56+00:00",
  "states": "all",
  "categories": [
   {
@@ -217,12 +217,12 @@
    "jurisdiction": "state",
    "state": "MI",
    "bill": "HB 6581",
-   "title": "Environmental protection: other; climate resiliency corps; create.",
+   "title": "Environmental protection: other; climate resiliency corps; create. Creates new act.",
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "in_committee",
    "status_label": "In committee",
    "latest_action": "bill electronically reproduced 12/17/2026",
-   "latest_action_date": "2026-12-17",
+   "latest_action_date": "2026-12-22",
    "upcoming": false,
    "introduced": null,
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6581",
@@ -238,8 +238,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-22",
+   "previous_status_label": "In committee"
   },
   {
    "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
@@ -1164,6 +1165,61 @@
    "change": null
   },
   {
+   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 933",
+   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "PRESENTED TO GOVERNOR 12/21/2026 9:04 AM",
+   "latest_action_date": "2026-12-22",
+   "upcoming": false,
+   "introduced": "2026-04-23",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "first_seen": "2026-12-18",
+   "change": "moved",
+   "changed_on": "2026-12-22",
+   "previous_status_label": "Enrolled"
+  },
+  {
+   "id": "0d955fc8-6f9e-4ca8-aa90-c082ec0d68dc",
+   "jurisdiction": "state",
+   "state": "MI",
+   "bill": "SB 692",
+   "title": "Transportation: authorities; reference to the Michigan election law in the regional transit authority act; modify. Amends sec. 10 of 2012 PA 387 (MCL 124.550).",
+   "session": "2025-2026 Regular Session (103rd Legislature)",
+   "status": "enrolled",
+   "status_label": "Enrolled",
+   "latest_action": "PRESENTED TO GOVERNOR 12/21/2026 8:36 AM",
+   "latest_action_date": "2026-12-22",
+   "upcoming": false,
+   "introduced": "2025-10-30",
+   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0692",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-22",
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "bfbb3075-38d3-4742-8003-52560c332951",
    "jurisdiction": "state",
    "state": "NJ",
@@ -1215,33 +1271,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-19",
    "changed_on": "2026-12-19",
-   "change": "new"
-  },
-  {
-   "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "SB 933",
-   "title": "Public utilities: electric utilities; electronic transmission infrastructure; allow to use existing rights-of-way. Amends sec. 13 of 1925 PA 368 (MCL 247.183) & adds sec. 13a.",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "enrolled",
-   "status_label": "Enrolled",
-   "latest_action": "ORDERED ENROLLED",
-   "latest_action_date": "2026-12-16",
-   "upcoming": false,
-   "introduced": "2026-04-23",
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-SB-0933",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
    "change": null
   },
   {
@@ -1272,33 +1301,6 @@
    "change": null
   },
   {
-   "id": "0d97a3b6-a971-4757-9c54-3571abbd4947",
-   "jurisdiction": "state",
-   "state": "MI",
-   "bill": "HB 6556",
-   "title": "Vehicles: registration; electric vehicle registration fee; modify. Amends sec. 801 of 1949 PA 300 (MCL 257.801) & adds sec. 801d.",
-   "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "bill electronically reproduced 12/15/2026",
-   "latest_action_date": "2026-12-16",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6556",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-16",
-   "changed_on": "2026-12-16",
-   "change": null
-  },
-  {
    "id": "59b1094f-4ebd-42e9-9a86-8d71b138c19d",
    "jurisdiction": "state",
    "state": "OH",
@@ -1323,8 +1325,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-16",
    "changed_on": "2026-12-19",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
