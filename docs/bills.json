@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-22T03:47:56+00:00",
+ "generated_at": "2026-12-22T17:57:15+00:00",
  "states": "all",
  "categories": [
   {
@@ -238,8 +238,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-22",
+   "change": "moved",
    "previous_status_label": "In committee"
   },
   {
@@ -390,8 +390,8 @@
    "session": "2025-2026 Regular Session (103rd Legislature)",
    "status": "enrolled",
    "status_label": "Enrolled",
-   "latest_action": "bill ordered enrolled",
-   "latest_action_date": "2026-12-17",
+   "latest_action": "presented to the Governor 12/21/2026 10:40 AM",
+   "latest_action_date": "2026-12-22",
    "upcoming": false,
    "introduced": "2025-03-11",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4192",
@@ -405,8 +405,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-22",
+   "previous_status_label": "Enrolled"
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -715,7 +716,7 @@
    "status": "in_committee",
    "status_label": "In committee",
    "latest_action": "bill electronically reproduced 12/17/2026",
-   "latest_action_date": "2026-12-17",
+   "latest_action_date": "2026-12-22",
    "upcoming": false,
    "introduced": null,
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-6576",
@@ -729,8 +730,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "changed_on": "2026-12-18",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-22",
+   "previous_status_label": "In committee"
   },
   {
    "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
@@ -1188,8 +1190,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-22",
+   "change": "moved",
    "previous_status_label": "Enrolled"
   },
   {
@@ -1215,9 +1217,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-22",
    "changed_on": "2026-12-22",
-   "first_seen": "2026-12-22"
+   "change": "new"
   },
   {
    "id": "bfbb3075-38d3-4742-8003-52560c332951",
