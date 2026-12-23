@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-22T17:57:15+00:00",
+ "generated_at": "2026-12-23T03:14:04+00:00",
  "states": "all",
  "categories": [
   {
@@ -405,8 +405,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-22",
+   "change": "moved",
    "previous_status_label": "Enrolled"
   },
   {
@@ -730,8 +730,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-22",
+   "change": "moved",
    "previous_status_label": "In committee"
   },
   {
@@ -1150,7 +1150,7 @@
    "status_label": "Enacted",
    "latest_action": "Enacted without Mayor's Signature with Act Number A26-0509, Expires on Mar 23, 2027",
    "latest_action_date": "2026-12-23",
-   "upcoming": true,
+   "upcoming": false,
    "introduced": null,
    "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
    "category": "infrastructure-resilience",
@@ -1246,7 +1246,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-20",
    "changed_on": "2026-12-20",
-   "change": "new"
+   "change": null
   },
   {
    "id": "9fdf840d-ae0f-48fb-a32b-6e43d8659596",
