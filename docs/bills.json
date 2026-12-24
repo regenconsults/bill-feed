@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-23T17:50:56+00:00",
+ "generated_at": "2026-12-24T03:06:51+00:00",
  "states": "all",
  "categories": [
   {
@@ -894,7 +894,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-21",
    "changed_on": "2026-12-21",
-   "change": "new"
+   "change": null
   },
   {
    "id": "3ab40798-3196-4abf-aa36-275d7b50f3dd",
@@ -1222,6 +1222,33 @@
    "change": "new"
   },
   {
+   "id": "2a82072b-8456-4d66-b5bc-df98dba19913",
+   "jurisdiction": "state",
+   "state": "NY",
+   "bill": "A 7633",
+   "title": "Relates to electric charging station fee transparency",
+   "session": "2025-2026 Regular Session",
+   "status": "vetoed",
+   "status_label": "Vetoed",
+   "latest_action": "TABLED",
+   "latest_action_date": "2026-12-21",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A7633?summary=&detail=",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-24",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "bfbb3075-38d3-4742-8003-52560c332951",
    "jurisdiction": "state",
    "state": "NJ",
@@ -1435,33 +1462,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-02",
    "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "b8c335e6-6317-44ea-b112-db137e3b195c",
-   "jurisdiction": "state",
-   "state": "NY",
-   "bill": "A 10510",
-   "title": "Prohibits gas and electric corporations from recovering costs related to labor-related legal activity or workers' compensation loss adjustment expenses from ratepayers",
-   "session": "2025-2026 Regular Session",
-   "status": "vetoed",
-   "status_label": "Vetoed",
-   "latest_action": "TABLED",
-   "latest_action_date": "2026-11-20",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A10510?summary=&detail=",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-21",
-   "changed_on": "2026-11-21",
    "change": null
   }
  ]
