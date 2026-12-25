@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-24T17:40:01+00:00",
+ "generated_at": "2026-12-25T03:00:16+00:00",
  "states": "all",
  "categories": [
   {
@@ -239,8 +239,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-22",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "7ba4145c-7472-4a31-bac5-b26694e6d1c7",
@@ -406,8 +405,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-22",
-   "change": "moved",
-   "previous_status_label": "Enrolled"
+   "change": null
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -731,8 +729,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-22",
-   "change": "moved",
-   "previous_status_label": "In committee"
+   "change": null
   },
   {
    "id": "c94bdaff-a800-4607-bfd9-1c20ceae1bb7",
@@ -1191,8 +1188,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-18",
    "changed_on": "2026-12-22",
-   "change": "moved",
-   "previous_status_label": "Enrolled"
+   "change": null
   },
   {
    "id": "0d955fc8-6f9e-4ca8-aa90-c082ec0d68dc",
@@ -1219,7 +1215,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-22",
    "changed_on": "2026-12-22",
-   "change": "new"
+   "change": null
   },
   {
    "id": "2a82072b-8456-4d66-b5bc-df98dba19913",
@@ -1357,6 +1353,33 @@
    "change": null
   },
   {
+   "id": "99522822-4461-4aa2-8a62-8eba8be1c99b",
+   "jurisdiction": "state",
+   "state": "NY",
+   "bill": "A 1012",
+   "title": "Requires NYSERDA to develop a comprehensive electric vehicle fast charging station implementation plan",
+   "session": "2025-2026 Regular Session",
+   "status": "vetoed",
+   "status_label": "Vetoed",
+   "latest_action": "TABLED",
+   "latest_action_date": "2026-12-14",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://legislation.nysenate.gov/api/3/bills/2025-2026/A1012?summary=&detail=",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-25",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
    "jurisdiction": "state",
    "state": "MA",
@@ -1424,33 +1447,6 @@
    "upcoming": false,
    "introduced": "2026-05-14",
    "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2748",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-02",
-   "changed_on": "2026-12-02",
-   "change": null
-  },
-  {
-   "id": "a6ef36c5-688c-4c81-944a-f6a924b2bfa6",
-   "jurisdiction": "state",
-   "state": "CA",
-   "bill": "AB 443",
-   "title": "Energy Commission: integrated energy policy report: curtailed solar and wind generation: hydrogen production.",
-   "session": "2025-2026 Regular Session",
-   "status": "in_committee",
-   "status_label": "In committee",
-   "latest_action": "From Senate committee without further action.",
-   "latest_action_date": "2026-11-30",
-   "upcoming": false,
-   "introduced": null,
-   "url": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB443",
    "category": "infrastructure-resilience",
    "category_name": "Infrastructure & Resilience",
    "categories": [
