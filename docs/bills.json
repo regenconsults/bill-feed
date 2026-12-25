@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-25T03:00:16+00:00",
+ "generated_at": "2026-12-25T17:35:52+00:00",
  "states": "all",
  "categories": [
   {
@@ -1375,9 +1375,9 @@
     "Infrastructure & Resilience"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-25",
    "changed_on": "2026-12-25",
-   "first_seen": "2026-12-25"
+   "change": "new"
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
