@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-25T17:35:52+00:00",
+ "generated_at": "2026-12-26T02:52:32+00:00",
  "states": "all",
  "categories": [
   {
@@ -813,19 +813,19 @@
    "change": null
   },
   {
-   "id": "999ee4e5-eb9d-4dba-8a88-532db1ac4f7c",
+   "id": "d15f1860-a148-49ca-8ce8-53b092f654f9",
    "jurisdiction": "state",
    "state": "IL",
-   "bill": "HJR 69",
+   "bill": "HR 1082",
    "title": "RECYCLING MASCOT-LOOP THE CART",
    "session": "104th General Assembly, 2026 Session",
-   "status": "introduced",
-   "status_label": "Introduced",
-   "latest_action": "Filed with the Clerk by Rep. Joyce Mason",
-   "latest_action_date": "2026-10-26",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Added Co-Sponsor Rep. Michelle Mussman",
+   "latest_action_date": "2026-11-20",
    "upcoming": false,
    "introduced": null,
-   "url": "https://ilga.gov/Legislation/BillStatus?DocNum=69&GAID=18&DocTypeID=HJR&LegId=168985&SessionID=114",
+   "url": "https://ilga.gov/Legislation/BillStatus?DocNum=1082&GAID=18&DocTypeID=HR&LegId=169144&SessionID=114",
    "category": "materials-circularity",
    "category_name": "Materials & Circularity",
    "categories": [
@@ -835,9 +835,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "first_seen": "2026-10-26",
-   "changed_on": "2026-10-26",
-   "change": null
+   "change": "new",
+   "changed_on": "2026-12-26",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "e859edd8-f087-48f8-b3d4-0795da6ad0cf",
