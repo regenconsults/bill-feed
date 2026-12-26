@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-26T02:52:32+00:00",
+ "generated_at": "2026-12-26T16:52:00+00:00",
  "states": "all",
  "categories": [
   {
@@ -651,6 +651,33 @@
    "change": null
   },
   {
+   "id": "339cc0b2-ea1e-45ef-a871-1e8cec7e1141",
+   "jurisdiction": "state",
+   "state": "IL",
+   "bill": "HB 1843",
+   "title": "MUNI CD-ZONING LIMITS",
+   "session": "104th General Assembly, 2026 Session",
+   "status": "in_committee",
+   "status_label": "In committee",
+   "latest_action": "Added as Alternate Co-Sponsor Sen. Lakesia Collins",
+   "latest_action_date": "2026-11-18",
+   "upcoming": false,
+   "introduced": "2025-04-08",
+   "url": "https://ilga.gov/Legislation/BillStatus?DocNum=1843&GAID=18&DocTypeID=HB&LegId=159333&SessionID=114",
+   "category": "land-use",
+   "category_name": "Land Use & Development",
+   "categories": [
+    "land-use"
+   ],
+   "topics": [
+    "Land Use & Development"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2026-12-26",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "38006d83-aa0a-4b9d-a359-4afe2827ed3f",
    "jurisdiction": "state",
    "state": "PA",
@@ -675,33 +702,6 @@
    "classification": "auto-title",
    "first_seen": "2026-11-21",
    "changed_on": "2026-11-21",
-   "change": null
-  },
-  {
-   "id": "95dcd51d-7d41-4a15-acf9-a238a989d633",
-   "jurisdiction": "state",
-   "state": "MA",
-   "bill": "H 5552",
-   "title": "An Act releasing certain land use restrictions held by the commonwealth in the city of Revere",
-   "session": "2025-2026 Regular Session (194th General Court)",
-   "status": "enacted",
-   "status_label": "Enacted",
-   "latest_action": "Signed by the Governor, Chapter 272 of the Acts of 2026",
-   "latest_action_date": "2026-11-17",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://malegislature.gov/Bills/194/H5552",
-   "category": "land-use",
-   "category_name": "Land Use & Development",
-   "categories": [
-    "land-use"
-   ],
-   "topics": [
-    "Land Use & Development"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-11-20",
-   "changed_on": "2026-11-20",
    "change": null
   },
   {
@@ -835,9 +835,9 @@
     "Materials & Circularity"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-26",
    "changed_on": "2026-12-26",
-   "first_seen": "2026-12-26"
+   "change": "new"
   },
   {
    "id": "e859edd8-f087-48f8-b3d4-0795da6ad0cf",
