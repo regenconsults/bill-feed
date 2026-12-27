@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-26T16:52:00+00:00",
+ "generated_at": "2026-12-27T02:23:54+00:00",
  "states": "all",
  "categories": [
   {
@@ -673,9 +673,9 @@
     "Land Use & Development"
    ],
    "classification": "auto-title",
-   "change": "new",
+   "first_seen": "2026-12-26",
    "changed_on": "2026-12-26",
-   "first_seen": "2026-12-26"
+   "change": "new"
   },
   {
    "id": "38006d83-aa0a-4b9d-a359-4afe2827ed3f",
@@ -1242,7 +1242,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-24",
    "changed_on": "2026-12-24",
-   "change": "new"
+   "change": null
   },
   {
    "id": "bfbb3075-38d3-4742-8003-52560c332951",
