@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-27T17:22:20+00:00",
+ "generated_at": "2026-12-28T02:47:36+00:00",
  "states": "all",
  "categories": [
   {
@@ -1145,8 +1145,8 @@
    "session": "Council Period 26 (2025-2026)",
    "status": "enacted",
    "status_label": "Enacted",
-   "latest_action": "Enacted without Mayor's Signature with Act Number A26-0509, Expires on Mar 23, 2027",
-   "latest_action_date": "2026-12-23",
+   "latest_action": "Act A26-0509 Published in DC Register Vol 73 and Page 015882, Expires on Mar 23, 2027",
+   "latest_action_date": "2026-12-25",
    "upcoming": false,
    "introduced": null,
    "url": "https://lims.dccouncil.gov/api/v2/PublicData/BulkData/1/26",
@@ -1160,8 +1160,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-17",
-   "changed_on": "2026-12-17",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-28",
+   "previous_status_label": "Enacted"
   },
   {
    "id": "5215d456-8d5a-45c8-ac4c-26b52b2c871a",
@@ -1377,7 +1378,7 @@
    "classification": "auto-title",
    "first_seen": "2026-12-25",
    "changed_on": "2026-12-25",
-   "change": "new"
+   "change": null
   },
   {
    "id": "d33840e6-5c46-4fb2-9847-dc0a85104f2d",
