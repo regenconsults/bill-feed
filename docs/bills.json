@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-28T02:47:36+00:00",
+ "generated_at": "2026-12-28T21:28:46+00:00",
  "states": "all",
  "categories": [
   {
@@ -1160,8 +1160,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-17",
-   "change": "moved",
    "changed_on": "2026-12-28",
+   "change": "moved",
    "previous_status_label": "Enacted"
   },
   {
