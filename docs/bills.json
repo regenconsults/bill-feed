@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-31T03:33:32+00:00",
+ "generated_at": "2026-12-31T18:33:48+00:00",
  "states": "all",
  "categories": [
   {
@@ -387,10 +387,10 @@
    "bill": "HB 4192",
    "title": "Environmental protection: permits; groundwater discharge permit requirements; modify. Amends sec. 3122 of 1994 PA 451 (MCL 324.3122).",
    "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "enrolled",
-   "status_label": "Enrolled",
-   "latest_action": "presented to the Governor 12/21/2026 10:40 AM",
-   "latest_action_date": "2026-12-22",
+   "status": "enacted",
+   "status_label": "Enacted",
+   "latest_action": "assigned PA 128'26",
+   "latest_action_date": "2026-12-31",
    "upcoming": false,
    "introduced": "2025-03-11",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-HB-4192",
@@ -404,8 +404,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "changed_on": "2026-12-22",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-31",
+   "previous_status_label": "Enrolled"
   },
   {
    "id": "7f76a37d-dfb3-4ae3-ad29-98075e837294",
@@ -1187,8 +1188,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-31",
+   "change": "moved",
    "previous_status_label": "Enrolled"
   },
   {
@@ -1196,12 +1197,12 @@
    "jurisdiction": "state",
    "state": "MI",
    "bill": "SB 692",
-   "title": "Transportation: authorities; reference to the Michigan election law in the regional transit authority act; modify. Amends sec. 10 of 2012 PA 387 (MCL 124.550).",
+   "title": "Transportation: authorities; reference to the Michigan election law in the regional transit authority act; modify. Amends sec. 10 of 2012 PA 387 (MCL 124.550).   TIE BAR WITH: SB 0691'25",
    "session": "2025-2026 Regular Session (103rd Legislature)",
-   "status": "enrolled",
-   "status_label": "Enrolled",
-   "latest_action": "PRESENTED TO GOVERNOR 12/21/2026 8:36 AM",
-   "latest_action_date": "2026-12-22",
+   "status": "enacted",
+   "status_label": "Enacted",
+   "latest_action": "ASSIGNED PA 0169'26",
+   "latest_action_date": "2026-12-23",
    "upcoming": false,
    "introduced": "2025-10-30",
    "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2025-SB-0692",
@@ -1215,8 +1216,9 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-22",
-   "changed_on": "2026-12-22",
-   "change": null
+   "change": "moved",
+   "changed_on": "2026-12-31",
+   "previous_status_label": "Enrolled"
   },
   {
    "id": "2a82072b-8456-4d66-b5bc-df98dba19913",
