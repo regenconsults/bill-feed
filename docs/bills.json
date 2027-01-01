@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated_at": "2026-12-31T18:33:48+00:00",
+ "generated_at": "2027-01-01T03:39:44+00:00",
  "states": "all",
  "categories": [
   {
@@ -404,8 +404,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-18",
-   "change": "moved",
    "changed_on": "2026-12-31",
+   "change": "moved",
    "previous_status_label": "Enrolled"
   },
   {
@@ -1138,6 +1138,33 @@
    "change": null
   },
   {
+   "id": "d921b21d-5ae2-4aab-9178-9118fe7bea4e",
+   "jurisdiction": "state",
+   "state": "MA",
+   "bill": "HD 6682",
+   "title": "MassCEC EV Projections",
+   "session": "2025-2026 Regular Session (194th General Court)",
+   "status": null,
+   "status_label": "In progress",
+   "latest_action": "Placed on file",
+   "latest_action_date": "2026-12-31",
+   "upcoming": false,
+   "introduced": null,
+   "url": "https://malegislature.gov/Bills/194/HD6682",
+   "category": "infrastructure-resilience",
+   "category_name": "Infrastructure & Resilience",
+   "categories": [
+    "infrastructure-resilience"
+   ],
+   "topics": [
+    "Infrastructure & Resilience"
+   ],
+   "classification": "auto-title",
+   "change": "new",
+   "changed_on": "2027-01-01",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "db47c3ce-04b0-4179-9e3d-d41e97787aba",
    "jurisdiction": "state",
    "state": "DC",
@@ -1216,8 +1243,8 @@
    ],
    "classification": "auto-title",
    "first_seen": "2026-12-22",
-   "change": "moved",
    "changed_on": "2026-12-31",
+   "change": "moved",
    "previous_status_label": "Enrolled"
   },
   {
@@ -1407,33 +1434,6 @@
    "classification": "auto-title",
    "first_seen": "2026-12-15",
    "changed_on": "2026-12-15",
-   "change": null
-  },
-  {
-   "id": "429f0847-8848-41c9-b753-9176958d9b60",
-   "jurisdiction": "state",
-   "state": "MA",
-   "bill": "SD 4385",
-   "title": "Massachusetts Clean Energy Center Electric Vehicle Projection 2026 Report",
-   "session": "2025-2026 Regular Session (194th General Court)",
-   "status": null,
-   "status_label": "In progress",
-   "latest_action": "Placed on file",
-   "latest_action_date": "2026-12-03",
-   "upcoming": false,
-   "introduced": null,
-   "url": "https://malegislature.gov/Bills/194/SD4385",
-   "category": "infrastructure-resilience",
-   "category_name": "Infrastructure & Resilience",
-   "categories": [
-    "infrastructure-resilience"
-   ],
-   "topics": [
-    "Infrastructure & Resilience"
-   ],
-   "classification": "auto-title",
-   "first_seen": "2026-12-04",
-   "changed_on": "2026-12-04",
    "change": null
   },
   {
